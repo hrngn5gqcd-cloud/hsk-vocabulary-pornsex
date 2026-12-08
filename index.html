@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="HSK 1 sözcüklerini haritada izleyin, kartla hatırlayın, sesini dinleyin ve çizim sırasını yazın.">
+  <title>HSK 1 sözcük haritası</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="https://cdn.jsdelivr.net/npm/hanzi-writer@3.5.0/dist/hanzi-writer.min.js" defer></script>
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#harita">Haritaya geç</a>
+
+  <header class="top">
+    <h1>HSK 1 sözcük haritası</h1>
+    <div class="progress" id="progress">
+      <p class="progress-count" id="progress-label">0 / 0 öğrenildi (%0)</p>
+      <div class="bar" id="bar" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" aria-labelledby="progress-label">
+        <span class="bar-fill" id="bar-fill"></span>
+      </div>
+      <p class="progress-split"><span id="learning-count">0 öğreniliyor</span><span id="new-count">0 yeni</span></p>
+    </div>
+    <div class="menu">
+      <button type="button" class="button button-quiet" id="data-toggle" aria-expanded="false" aria-controls="data-panel">Veri</button>
+      <div class="menu-panel" id="data-panel" hidden>
+        <button type="button" class="menu-item" id="export-progress">İlerlemeyi dışa aktar</button>
+        <button type="button" class="menu-item" id="import-progress">İlerlemeyi içe aktar</button>
+        <button type="button" class="menu-item menu-item-danger" id="reset-progress">İlerlemeyi sıfırla</button>
+        <input type="file" id="import-file" accept="application/json,.json" hidden>
+      </div>
+    </div>
+  </header>
+
+  <p class="banner" id="banner" role="status" hidden></p>
+  <noscript>
+    <p class="banner">Sözcük haritası, kartlar ve çizim sırası için JavaScript gerekir. Sayfayı komut dosyaları açıkken yenileyin.</p>
+  </noscript>
+
+  <section class="controls" aria-label="Süzgeçler">
+    <label class="search">
+      <span class="search-label">Ara</span>
+      <input id="search" type="search" placeholder="Hanzi, pinyin veya Türkçe anlam" autocomplete="off" enterkeyhint="search">
+    </label>
+    <div class="filters" id="filters" role="radiogroup" aria-label="Sözcük türü">
+      <button type="button" class="chip is-on" role="radio" aria-checked="true" data-category="all">Tümü</button>
+      <button type="button" class="chip" role="radio" aria-checked="false" data-category="noun">İsimler</button>
+      <button type="button" class="chip" role="radio" aria-checked="false" data-category="verb">Fiiller</button>
+      <button type="button" class="chip" role="radio" aria-checked="false" data-category="adjective">Sıfatlar</button>
+      <button type="button" class="chip" role="radio" aria-checked="false" data-category="function">İşlev sözcükleri</button>
+      <button type="button" class="chip" role="radio" aria-checked="false" data-category="adverb">Zarflar</button>
+    </div>
+    <div class="toggles">
+      <button type="button" class="button button-quiet is-on" id="toggle-pinyin" aria-pressed="true">Pinyin göster</button>
+      <button type="button" class="button button-quiet" id="toggle-mastered" aria-pressed="false">Öğrenilenleri gizle</button>
+    </div>
+    <button type="button" class="button button-primary" id="start-study">Çalışmaya başla</button>
+  </section>
+
+  <div class="workspace">
+    <main id="harita" class="map" aria-live="polite">
+      <div class="skeleton" id="skeleton" aria-hidden="true">
+        <span></span><span></span><span></span><span></span><span></span><span></span>
+        <span></span><span></span><span></span><span></span><span></span><span></span>
+      </div>
+    </main>
+
+    <aside class="inspector" id="inspector" aria-labelledby="inspector-title">
+      <div class="inspector-empty" id="inspector-empty">
+        <h2 id="inspector-title">Sözcük kartı</h2>
+        <p>Bir karo seçin. Anlam, örnek cümle ve çizim sırası burada açılır.</p>
+      </div>
+      <div class="inspector-body" id="inspector-body" hidden>
+        <div class="inspector-head">
+          <p class="status-label" id="detail-status"></p>
+          <button type="button" class="button button-quiet" id="close-inspector">Kapat</button>
+        </div>
+        <p class="detail-hanzi" id="detail-hanzi" lang="zh-CN"></p>
+        <p class="detail-pinyin" id="detail-pinyin"></p>
+        <p class="detail-meaning" id="detail-meaning"></p>
+        <p class="badge" id="detail-category"></p>
+        <div class="audio-row">
+          <button type="button" class="button" id="speak-word">Sözcüğü dinle</button>
+          <button type="button" class="button" id="speak-example">Örneği dinle</button>
+        </div>
+        <p class="voice-note" id="voice-note" hidden></p>
+        <figure class="example">
+          <blockquote id="detail-zh" lang="zh-CN"></blockquote>
+          <p id="detail-example-py"></p>
+          <figcaption id="detail-tr"></figcaption>
+        </figure>
+        <div class="strokes">
+          <h3>Çizim sırası</h3>
+          <div class="stroke-row" id="stroke-row"></div>
+          <div class="audio-row">
+            <button type="button" class="button" id="animate-strokes">Çizim sırasını oynat</button>
+            <button type="button" class="button" id="quiz-strokes">Yazma alıştırması</button>
+            <button type="button" class="button button-quiet" id="reset-strokes">Temizle</button>
+          </div>
+          <p class="stroke-note" id="stroke-note"></p>
+        </div>
+      </div>
+    </aside>
+  </div>
+  <button type="button" class="scrim" id="scrim" hidden tabindex="-1" aria-label="Paneli kapat"></button>
+
+  <div class="study" id="study" hidden>
+    <div class="study-dialog" role="dialog" aria-modal="true" aria-labelledby="study-title">
+      <div class="study-bar">
+        <h2 id="study-title">Aktif hatırlama</h2>
+        <p id="study-count"></p>
+        <button type="button" class="button button-quiet" id="close-study">Kapat</button>
+      </div>
+      <div class="card" id="card" tabindex="0">
+        <div class="card-inner">
+          <div class="card-face card-front">
+            <p class="card-hanzi" id="card-hanzi" lang="zh-CN"></p>
+            <p class="card-hint" id="card-hint" hidden></p>
+            <div class="audio-row">
+              <button type="button" class="button" id="card-speak">Telaffuzu dinle</button>
+              <button type="button" class="button button-quiet" id="card-hint-toggle" aria-pressed="false">Pinyin ipucu</button>
+            </div>
+          </div>
+          <div class="card-face card-back" inert>
+            <p class="card-back-py" id="card-pinyin"></p>
+            <p class="card-back-meaning" id="card-meaning"></p>
+            <p class="badge" id="card-category"></p>
+            <blockquote id="card-zh" lang="zh-CN"></blockquote>
+            <p id="card-example-py"></p>
+            <p id="card-tr"></p>
+            <button type="button" class="button" id="card-speak-example">Örneği dinle</button>
+          </div>
+        </div>
+      </div>
+      <div class="grades" id="grades">
+        <button type="button" class="button grade" id="grade-hard">Zor</button>
+        <button type="button" class="button grade" id="grade-good">İyi</button>
+        <button type="button" class="button grade grade-easy" id="grade-easy">Kolay</button>
+      </div>
+      <p class="keys" id="study-keys">Boşluk çevirir. 1 zor, 2 iyi, 3 kolay. R ses. Esc kapatır.</p>
+      <div class="study-done" id="study-done" hidden>
+        <p>Bu oturum bitti. İşaretlediğiniz sözcükler haritada duruyor.</p>
+        <button type="button" class="button button-primary" id="study-finish">Haritaya dön</button>
+      </div>
+    </div>
+  </div>
+</body>
+</html>

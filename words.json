@@ -1,0 +1,3002 @@
+[
+  {
+    "id": 1,
+    "hanzi": "爱",
+    "pinyin": "ài",
+    "meaning": "sevmek",
+    "category": "verb",
+    "example_zh": "我爱我的家。",
+    "example_pinyin": "Wǒ ài wǒ de jiā.",
+    "example_tr": "Evimi seviyorum."
+  },
+  {
+    "id": 2,
+    "hanzi": "八",
+    "pinyin": "bā",
+    "meaning": "sekiz",
+    "category": "function",
+    "example_zh": "我有八个朋友。",
+    "example_pinyin": "Wǒ yǒu bā gè péngyou.",
+    "example_tr": "Sekiz arkadaşım var."
+  },
+  {
+    "id": 3,
+    "hanzi": "爸爸",
+    "pinyin": "bàba",
+    "meaning": "baba",
+    "category": "noun",
+    "example_zh": "这是我爸爸。",
+    "example_pinyin": "Zhè shì wǒ bàba.",
+    "example_tr": "Bu benim babam."
+  },
+  {
+    "id": 4,
+    "hanzi": "吧",
+    "pinyin": "ba",
+    "meaning": "(öneri veya onay bildiren edat)",
+    "category": "function",
+    "example_zh": "我们走吧。",
+    "example_pinyin": "Wǒmen zǒu ba.",
+    "example_tr": "Hadi gidelim."
+  },
+  {
+    "id": 5,
+    "hanzi": "白天",
+    "pinyin": "báitiān",
+    "meaning": "gündüz",
+    "category": "noun",
+    "example_zh": "现在是白天。",
+    "example_pinyin": "Xiànzài shì báitiān.",
+    "example_tr": "Şimdi gündüz."
+  },
+  {
+    "id": 6,
+    "hanzi": "百",
+    "pinyin": "bǎi",
+    "meaning": "yüz",
+    "category": "function",
+    "example_zh": "我有一百块钱。",
+    "example_pinyin": "Wǒ yǒu yìbǎi kuài qián.",
+    "example_tr": "Yüz yuanım var."
+  },
+  {
+    "id": 7,
+    "hanzi": "半",
+    "pinyin": "bàn",
+    "meaning": "yarım",
+    "category": "function",
+    "example_zh": "现在三点半。",
+    "example_pinyin": "Xiànzài sān diǎn bàn.",
+    "example_tr": "Saat üç buçuk."
+  },
+  {
+    "id": 8,
+    "hanzi": "包子",
+    "pinyin": "bāozi",
+    "meaning": "buharda pişmiş çörek",
+    "category": "noun",
+    "example_zh": "我喜欢吃包子。",
+    "example_pinyin": "Wǒ xǐhuan chī bāozi.",
+    "example_tr": "Baozi yemeyi seviyorum."
+  },
+  {
+    "id": 9,
+    "hanzi": "杯子",
+    "pinyin": "bēizi",
+    "meaning": "bardak, fincan",
+    "category": "noun",
+    "example_zh": "请给我一个杯子。",
+    "example_pinyin": "Qǐng gěi wǒ yí gè bēizi.",
+    "example_tr": "Lütfen bana bir bardak ver."
+  },
+  {
+    "id": 10,
+    "hanzi": "本",
+    "pinyin": "běn",
+    "meaning": "(kitaplar için ölçü sözcüğü)",
+    "category": "function",
+    "example_zh": "我买一本书。",
+    "example_pinyin": "Wǒ mǎi yì běn shū.",
+    "example_tr": "Bir kitap alıyorum."
+  },
+  {
+    "id": 11,
+    "hanzi": "边",
+    "pinyin": "biān",
+    "meaning": "taraf, kenar",
+    "category": "noun",
+    "example_zh": "学校在这边。",
+    "example_pinyin": "Xuéxiào zài zhèbiān.",
+    "example_tr": "Okul bu tarafta."
+  },
+  {
+    "id": 12,
+    "hanzi": "病",
+    "pinyin": "bìng",
+    "meaning": "hastalık; hasta olmak",
+    "category": "noun",
+    "example_zh": "我病了。",
+    "example_pinyin": "Wǒ bìng le.",
+    "example_tr": "Hastayım."
+  },
+  {
+    "id": 13,
+    "hanzi": "不",
+    "pinyin": "bù",
+    "meaning": "değil; hayır",
+    "category": "adverb",
+    "example_zh": "我不是老师。",
+    "example_pinyin": "Wǒ bú shì lǎoshī.",
+    "example_tr": "Öğretmen değilim."
+  },
+  {
+    "id": 14,
+    "hanzi": "不客气",
+    "pinyin": "bú kèqi",
+    "meaning": "rica ederim, bir şey değil",
+    "category": "function",
+    "example_zh": "不客气。",
+    "example_pinyin": "Bú kèqi.",
+    "example_tr": "Rica ederim."
+  },
+  {
+    "id": 15,
+    "hanzi": "不要",
+    "pinyin": "búyào",
+    "meaning": "yapma; istememek",
+    "category": "adverb",
+    "example_zh": "请不要走。",
+    "example_pinyin": "Qǐng búyào zǒu.",
+    "example_tr": "Lütfen gitme."
+  },
+  {
+    "id": 16,
+    "hanzi": "菜",
+    "pinyin": "cài",
+    "meaning": "sebze; yemek",
+    "category": "noun",
+    "example_zh": "这个菜很好吃。",
+    "example_pinyin": "Zhège cài hěn hǎochī.",
+    "example_tr": "Bu yemek çok lezzetli."
+  },
+  {
+    "id": 17,
+    "hanzi": "茶",
+    "pinyin": "chá",
+    "meaning": "çay",
+    "category": "noun",
+    "example_zh": "我想喝茶。",
+    "example_pinyin": "Wǒ xiǎng hē chá.",
+    "example_tr": "Çay içmek istiyorum."
+  },
+  {
+    "id": 18,
+    "hanzi": "唱",
+    "pinyin": "chàng",
+    "meaning": "şarkı söylemek",
+    "category": "verb",
+    "example_zh": "她喜欢唱歌。",
+    "example_pinyin": "Tā xǐhuan chàng gē.",
+    "example_tr": "Şarkı söylemeyi seviyor."
+  },
+  {
+    "id": 19,
+    "hanzi": "超市",
+    "pinyin": "chāoshì",
+    "meaning": "süpermarket",
+    "category": "noun",
+    "example_zh": "我去超市买菜。",
+    "example_pinyin": "Wǒ qù chāoshì mǎi cài.",
+    "example_tr": "Süpermarkete sebze almaya gidiyorum."
+  },
+  {
+    "id": 20,
+    "hanzi": "车",
+    "pinyin": "chē",
+    "meaning": "araç, araba",
+    "category": "noun",
+    "example_zh": "我坐车去学校。",
+    "example_pinyin": "Wǒ zuò chē qù xuéxiào.",
+    "example_tr": "Okula arabayla gidiyorum."
+  },
+  {
+    "id": 21,
+    "hanzi": "吃",
+    "pinyin": "chī",
+    "meaning": "yemek (yemek)",
+    "category": "verb",
+    "example_zh": "我想吃米饭。",
+    "example_pinyin": "Wǒ xiǎng chī mǐfàn.",
+    "example_tr": "Pilav yemek istiyorum."
+  },
+  {
+    "id": 22,
+    "hanzi": "出租车",
+    "pinyin": "chūzūchē",
+    "meaning": "taksi",
+    "category": "noun",
+    "example_zh": "我们坐出租车。",
+    "example_pinyin": "Wǒmen zuò chūzūchē.",
+    "example_tr": "Taksiye biniyoruz."
+  },
+  {
+    "id": 23,
+    "hanzi": "穿",
+    "pinyin": "chuān",
+    "meaning": "giymek",
+    "category": "verb",
+    "example_zh": "我穿新衣服。",
+    "example_pinyin": "Wǒ chuān xīn yīfu.",
+    "example_tr": "Yeni kıyafet giyiyorum."
+  },
+  {
+    "id": 24,
+    "hanzi": "打电话",
+    "pinyin": "dǎ diànhuà",
+    "meaning": "telefon etmek",
+    "category": "verb",
+    "example_zh": "我给妈妈打电话。",
+    "example_pinyin": "Wǒ gěi māma dǎ diànhuà.",
+    "example_tr": "Annemi arıyorum."
+  },
+  {
+    "id": 25,
+    "hanzi": "大",
+    "pinyin": "dà",
+    "meaning": "büyük",
+    "category": "adjective",
+    "example_zh": "这个苹果很大。",
+    "example_pinyin": "Zhège píngguǒ hěn dà.",
+    "example_tr": "Bu elma çok büyük."
+  },
+  {
+    "id": 26,
+    "hanzi": "大家",
+    "pinyin": "dàjiā",
+    "meaning": "herkes",
+    "category": "function",
+    "example_zh": "大家都是学生。",
+    "example_pinyin": "Dàjiā dōu shì xuéshēng.",
+    "example_tr": "Herkes öğrenci."
+  },
+  {
+    "id": 27,
+    "hanzi": "大学",
+    "pinyin": "dàxué",
+    "meaning": "üniversite",
+    "category": "noun",
+    "example_zh": "我哥哥在大学。",
+    "example_pinyin": "Wǒ gēge zài dàxué.",
+    "example_tr": "Ağabeyim üniversitede."
+  },
+  {
+    "id": 28,
+    "hanzi": "大学生",
+    "pinyin": "dàxuéshēng",
+    "meaning": "üniversite öğrencisi",
+    "category": "noun",
+    "example_zh": "她是大学生。",
+    "example_pinyin": "Tā shì dàxuéshēng.",
+    "example_tr": "O, üniversite öğrencisi."
+  },
+  {
+    "id": 29,
+    "hanzi": "到",
+    "pinyin": "dào",
+    "meaning": "varmak",
+    "category": "verb",
+    "example_zh": "我到学校了。",
+    "example_pinyin": "Wǒ dào xuéxiào le.",
+    "example_tr": "Okula vardım."
+  },
+  {
+    "id": 30,
+    "hanzi": "的",
+    "pinyin": "de",
+    "meaning": "(iyelik veya niteleme edatı)",
+    "category": "function",
+    "example_zh": "这是我的书。",
+    "example_pinyin": "Zhè shì wǒ de shū.",
+    "example_tr": "Bu benim kitabım."
+  },
+  {
+    "id": 31,
+    "hanzi": "第",
+    "pinyin": "dì",
+    "meaning": "(sıra sayısı öneki)",
+    "category": "function",
+    "example_zh": "今天是第一天。",
+    "example_pinyin": "Jīntiān shì dì yī tiān.",
+    "example_tr": "Bugün ilk gün."
+  },
+  {
+    "id": 32,
+    "hanzi": "弟弟",
+    "pinyin": "dìdi",
+    "meaning": "erkek kardeş (küçük)",
+    "category": "noun",
+    "example_zh": "我有一个弟弟。",
+    "example_pinyin": "Wǒ yǒu yí gè dìdi.",
+    "example_tr": "Bir erkek kardeşim var."
+  },
+  {
+    "id": 33,
+    "hanzi": "点",
+    "pinyin": "diǎn",
+    "meaning": "nokta; saat",
+    "category": "function",
+    "example_zh": "现在三点。",
+    "example_pinyin": "Xiànzài sān diǎn.",
+    "example_tr": "Saat üç."
+  },
+  {
+    "id": 34,
+    "hanzi": "店",
+    "pinyin": "diàn",
+    "meaning": "dükkân",
+    "category": "noun",
+    "example_zh": "这个店很大。",
+    "example_pinyin": "Zhège diàn hěn dà.",
+    "example_tr": "Bu dükkân çok büyük."
+  },
+  {
+    "id": 35,
+    "hanzi": "电话",
+    "pinyin": "diànhuà",
+    "meaning": "telefon",
+    "category": "noun",
+    "example_zh": "这是我的电话。",
+    "example_pinyin": "Zhè shì wǒ de diànhuà.",
+    "example_tr": "Bu benim telefonum."
+  },
+  {
+    "id": 36,
+    "hanzi": "电脑",
+    "pinyin": "diànnǎo",
+    "meaning": "bilgisayar",
+    "category": "noun",
+    "example_zh": "我有电脑。",
+    "example_pinyin": "Wǒ yǒu diànnǎo.",
+    "example_tr": "Bilgisayarım var."
+  },
+  {
+    "id": 37,
+    "hanzi": "电视",
+    "pinyin": "diànshì",
+    "meaning": "televizyon",
+    "category": "noun",
+    "example_zh": "我晚上看电视。",
+    "example_pinyin": "Wǒ wǎnshang kàn diànshì.",
+    "example_tr": "Akşam televizyon izliyorum."
+  },
+  {
+    "id": 38,
+    "hanzi": "电影",
+    "pinyin": "diànyǐng",
+    "meaning": "film",
+    "category": "noun",
+    "example_zh": "这个电影很好看。",
+    "example_pinyin": "Zhège diànyǐng hěn hǎokàn.",
+    "example_tr": "Bu film çok güzel."
+  },
+  {
+    "id": 39,
+    "hanzi": "电影院",
+    "pinyin": "diànyǐngyuàn",
+    "meaning": "sinema",
+    "category": "noun",
+    "example_zh": "我们去电影院。",
+    "example_pinyin": "Wǒmen qù diànyǐngyuàn.",
+    "example_tr": "Sinemaya gidiyoruz."
+  },
+  {
+    "id": 40,
+    "hanzi": "东西",
+    "pinyin": "dōngxi",
+    "meaning": "şey, eşya",
+    "category": "noun",
+    "example_zh": "我买一些东西。",
+    "example_pinyin": "Wǒ mǎi yìxiē dōngxi.",
+    "example_tr": "Birkaç şey alıyorum."
+  },
+  {
+    "id": 41,
+    "hanzi": "都",
+    "pinyin": "dōu",
+    "meaning": "hepsi; ikisi de",
+    "category": "adverb",
+    "example_zh": "我们都是学生。",
+    "example_pinyin": "Wǒmen dōu shì xuéshēng.",
+    "example_tr": "Hepimiz öğrenciyiz."
+  },
+  {
+    "id": 42,
+    "hanzi": "读",
+    "pinyin": "dú",
+    "meaning": "okumak",
+    "category": "verb",
+    "example_zh": "我想读这个字。",
+    "example_pinyin": "Wǒ xiǎng dú zhège zì.",
+    "example_tr": "Bu karakteri okumak istiyorum."
+  },
+  {
+    "id": 43,
+    "hanzi": "读书",
+    "pinyin": "dúshū",
+    "meaning": "kitap okumak",
+    "category": "verb",
+    "example_zh": "他喜欢读书。",
+    "example_pinyin": "Tā xǐhuan dúshū.",
+    "example_tr": "Kitap okumayı seviyor."
+  },
+  {
+    "id": 44,
+    "hanzi": "对",
+    "pinyin": "duì",
+    "meaning": "doğru; -e, için",
+    "category": "adjective",
+    "example_zh": "你说得对。",
+    "example_pinyin": "Nǐ shuō de duì.",
+    "example_tr": "Doğru söylüyorsun."
+  },
+  {
+    "id": 45,
+    "hanzi": "对不起",
+    "pinyin": "duìbuqǐ",
+    "meaning": "özür dilerim",
+    "category": "verb",
+    "example_zh": "对不起，我来晚了。",
+    "example_pinyin": "Duìbuqǐ, wǒ lái wǎn le.",
+    "example_tr": "Özür dilerim, geç geldim."
+  },
+  {
+    "id": 46,
+    "hanzi": "多",
+    "pinyin": "duō",
+    "meaning": "çok; daha fazla",
+    "category": "adjective",
+    "example_zh": "这里人很多。",
+    "example_pinyin": "Zhèlǐ rén hěn duō.",
+    "example_tr": "Burada çok insan var."
+  },
+  {
+    "id": 47,
+    "hanzi": "多少",
+    "pinyin": "duōshao",
+    "meaning": "kaç, ne kadar",
+    "category": "function",
+    "example_zh": "你有多少钱？",
+    "example_pinyin": "Nǐ yǒu duōshao qián?",
+    "example_tr": "Ne kadar paran var?"
+  },
+  {
+    "id": 48,
+    "hanzi": "儿子",
+    "pinyin": "érzi",
+    "meaning": "oğul",
+    "category": "noun",
+    "example_zh": "他是我儿子。",
+    "example_pinyin": "Tā shì wǒ érzi.",
+    "example_tr": "O benim oğlum."
+  },
+  {
+    "id": 49,
+    "hanzi": "二",
+    "pinyin": "èr",
+    "meaning": "iki",
+    "category": "function",
+    "example_zh": "现在是二月。",
+    "example_pinyin": "Xiànzài shì èr yuè.",
+    "example_tr": "Şimdi şubat."
+  },
+  {
+    "id": 50,
+    "hanzi": "饭",
+    "pinyin": "fàn",
+    "meaning": "pilav, öğün",
+    "category": "noun",
+    "example_zh": "我们去吃饭。",
+    "example_pinyin": "Wǒmen qù chī fàn.",
+    "example_tr": "Yemeğe gidiyoruz."
+  },
+  {
+    "id": 51,
+    "hanzi": "饭店",
+    "pinyin": "fàndiàn",
+    "meaning": "lokanta",
+    "category": "noun",
+    "example_zh": "这家饭店很好。",
+    "example_pinyin": "Zhè jiā fàndiàn hěn hǎo.",
+    "example_tr": "Bu lokanta çok iyi."
+  },
+  {
+    "id": 52,
+    "hanzi": "房间",
+    "pinyin": "fángjiān",
+    "meaning": "oda",
+    "category": "noun",
+    "example_zh": "我的房间很小。",
+    "example_pinyin": "Wǒ de fángjiān hěn xiǎo.",
+    "example_tr": "Odam çok küçük."
+  },
+  {
+    "id": 53,
+    "hanzi": "非常",
+    "pinyin": "fēicháng",
+    "meaning": "çok, son derece",
+    "category": "adverb",
+    "example_zh": "我非常高兴。",
+    "example_pinyin": "Wǒ fēicháng gāoxìng.",
+    "example_tr": "Çok mutluyum."
+  },
+  {
+    "id": 54,
+    "hanzi": "飞机",
+    "pinyin": "fēijī",
+    "meaning": "uçak",
+    "category": "noun",
+    "example_zh": "我坐飞机。",
+    "example_pinyin": "Wǒ zuò fēijī.",
+    "example_tr": "Uçağa biniyorum."
+  },
+  {
+    "id": 55,
+    "hanzi": "分",
+    "pinyin": "fēn",
+    "meaning": "dakika",
+    "category": "function",
+    "example_zh": "现在三点十分。",
+    "example_pinyin": "Xiànzài sān diǎn shí fēn.",
+    "example_tr": "Saat üçü on geçiyor."
+  },
+  {
+    "id": 56,
+    "hanzi": "分钟",
+    "pinyin": "fēnzhōng",
+    "meaning": "dakika",
+    "category": "function",
+    "example_zh": "我看了十分钟。",
+    "example_pinyin": "Wǒ kàn le shí fēnzhōng.",
+    "example_tr": "On dakika izledim."
+  },
+  {
+    "id": 57,
+    "hanzi": "高兴",
+    "pinyin": "gāoxìng",
+    "meaning": "mutlu, sevinçli",
+    "category": "adjective",
+    "example_zh": "今天我很高兴。",
+    "example_pinyin": "Jīntiān wǒ hěn gāoxìng.",
+    "example_tr": "Bugün çok mutluyum."
+  },
+  {
+    "id": 58,
+    "hanzi": "歌",
+    "pinyin": "gē",
+    "meaning": "şarkı",
+    "category": "noun",
+    "example_zh": "这个歌很好听。",
+    "example_pinyin": "Zhège gē hěn hǎotīng.",
+    "example_tr": "Bu şarkı kulağa çok hoş geliyor."
+  },
+  {
+    "id": 59,
+    "hanzi": "哥哥",
+    "pinyin": "gēge",
+    "meaning": "ağabey",
+    "category": "noun",
+    "example_zh": "我哥哥是老师。",
+    "example_pinyin": "Wǒ gēge shì lǎoshī.",
+    "example_tr": "Ağabeyim öğretmen."
+  },
+  {
+    "id": 60,
+    "hanzi": "个",
+    "pinyin": "gè",
+    "meaning": "(genel ölçü sözcüğü)",
+    "category": "function",
+    "example_zh": "我有一个杯子。",
+    "example_pinyin": "Wǒ yǒu yí gè bēizi.",
+    "example_tr": "Bir bardağım var."
+  },
+  {
+    "id": 61,
+    "hanzi": "给",
+    "pinyin": "gěi",
+    "meaning": "vermek",
+    "category": "verb",
+    "example_zh": "请给我水。",
+    "example_pinyin": "Qǐng gěi wǒ shuǐ.",
+    "example_tr": "Lütfen bana su ver."
+  },
+  {
+    "id": 62,
+    "hanzi": "公司",
+    "pinyin": "gōngsī",
+    "meaning": "şirket",
+    "category": "noun",
+    "example_zh": "我爸爸在公司。",
+    "example_pinyin": "Wǒ bàba zài gōngsī.",
+    "example_tr": "Babam şirkette."
+  },
+  {
+    "id": 63,
+    "hanzi": "工作",
+    "pinyin": "gōngzuò",
+    "meaning": "çalışmak; iş",
+    "category": "verb",
+    "example_zh": "我在工作。",
+    "example_pinyin": "Wǒ zài gōngzuò.",
+    "example_tr": "Çalışıyorum."
+  },
+  {
+    "id": 64,
+    "hanzi": "狗",
+    "pinyin": "gǒu",
+    "meaning": "köpek",
+    "category": "noun",
+    "example_zh": "我有一只狗。",
+    "example_pinyin": "Wǒ yǒu yì zhī gǒu.",
+    "example_tr": "Bir köpeğim var."
+  },
+  {
+    "id": 65,
+    "hanzi": "贵",
+    "pinyin": "guì",
+    "meaning": "pahalı",
+    "category": "adjective",
+    "example_zh": "这个太贵了。",
+    "example_pinyin": "Zhège tài guì le.",
+    "example_tr": "Bu çok pahalı."
+  },
+  {
+    "id": 66,
+    "hanzi": "国",
+    "pinyin": "guó",
+    "meaning": "ülke",
+    "category": "noun",
+    "example_zh": "中国是一个国家。",
+    "example_pinyin": "Zhōngguó shì yí gè guó.",
+    "example_tr": "Çin bir ülke."
+  },
+  {
+    "id": 67,
+    "hanzi": "还",
+    "pinyin": "hái",
+    "meaning": "hâlâ; ayrıca",
+    "category": "adverb",
+    "example_zh": "他还是学生。",
+    "example_pinyin": "Tā hái shì xuéshēng.",
+    "example_tr": "O hâlâ öğrenci."
+  },
+  {
+    "id": 68,
+    "hanzi": "孩子",
+    "pinyin": "háizi",
+    "meaning": "çocuk",
+    "category": "noun",
+    "example_zh": "这个孩子很小。",
+    "example_pinyin": "Zhège háizi hěn xiǎo.",
+    "example_tr": "Bu çocuk çok küçük."
+  },
+  {
+    "id": 69,
+    "hanzi": "汉语",
+    "pinyin": "Hànyǔ",
+    "meaning": "Çince (dil)",
+    "category": "noun",
+    "example_zh": "我学汉语。",
+    "example_pinyin": "Wǒ xué Hànyǔ.",
+    "example_tr": "Çince öğreniyorum."
+  },
+  {
+    "id": 70,
+    "hanzi": "汉字",
+    "pinyin": "Hànzì",
+    "meaning": "Çin karakteri",
+    "category": "noun",
+    "example_zh": "我认识这个汉字。",
+    "example_pinyin": "Wǒ rènshi zhège Hànzì.",
+    "example_tr": "Bu karakteri tanıyorum."
+  },
+  {
+    "id": 71,
+    "hanzi": "好",
+    "pinyin": "hǎo",
+    "meaning": "iyi",
+    "category": "adjective",
+    "example_zh": "今天天气很好。",
+    "example_pinyin": "Jīntiān tiānqì hěn hǎo.",
+    "example_tr": "Bugün hava çok iyi."
+  },
+  {
+    "id": 72,
+    "hanzi": "好吃",
+    "pinyin": "hǎochī",
+    "meaning": "lezzetli",
+    "category": "adjective",
+    "example_zh": "这个菜很好吃。",
+    "example_pinyin": "Zhège cài hěn hǎochī.",
+    "example_tr": "Bu yemek çok lezzetli."
+  },
+  {
+    "id": 73,
+    "hanzi": "好看",
+    "pinyin": "hǎokàn",
+    "meaning": "güzel görünümlü",
+    "category": "adjective",
+    "example_zh": "这件衣服很好看。",
+    "example_pinyin": "Zhè jiàn yīfu hěn hǎokàn.",
+    "example_tr": "Bu kıyafet çok güzel duruyor."
+  },
+  {
+    "id": 74,
+    "hanzi": "好听",
+    "pinyin": "hǎotīng",
+    "meaning": "kulağa hoş gelen",
+    "category": "adjective",
+    "example_zh": "这个歌很好听。",
+    "example_pinyin": "Zhège gē hěn hǎotīng.",
+    "example_tr": "Bu şarkı kulağa hoş geliyor."
+  },
+  {
+    "id": 75,
+    "hanzi": "好玩儿",
+    "pinyin": "hǎowánr",
+    "meaning": "eğlenceli",
+    "category": "adjective",
+    "example_zh": "今天很好玩儿。",
+    "example_pinyin": "Jīntiān hěn hǎowánr.",
+    "example_tr": "Bugün çok eğlenceli."
+  },
+  {
+    "id": 76,
+    "hanzi": "号",
+    "pinyin": "hào",
+    "meaning": "numara",
+    "category": "noun",
+    "example_zh": "今天是五号。",
+    "example_pinyin": "Jīntiān shì wǔ hào.",
+    "example_tr": "Bugün ayın beşi."
+  },
+  {
+    "id": 77,
+    "hanzi": "喝",
+    "pinyin": "hē",
+    "meaning": "içmek",
+    "category": "verb",
+    "example_zh": "我想喝水。",
+    "example_pinyin": "Wǒ xiǎng hē shuǐ.",
+    "example_tr": "Su içmek istiyorum."
+  },
+  {
+    "id": 78,
+    "hanzi": "和",
+    "pinyin": "hé",
+    "meaning": "ve, ile",
+    "category": "function",
+    "example_zh": "我和你去学校。",
+    "example_pinyin": "Wǒ hé nǐ qù xuéxiào.",
+    "example_tr": "Seninle okula gidiyorum."
+  },
+  {
+    "id": 79,
+    "hanzi": "很",
+    "pinyin": "hěn",
+    "meaning": "çok",
+    "category": "adverb",
+    "example_zh": "我很忙。",
+    "example_pinyin": "Wǒ hěn máng.",
+    "example_tr": "Çok meşgulüm."
+  },
+  {
+    "id": 80,
+    "hanzi": "后",
+    "pinyin": "hòu",
+    "meaning": "arka; sonra",
+    "category": "noun",
+    "example_zh": "请坐后边。",
+    "example_pinyin": "Qǐng zuò hòubian.",
+    "example_tr": "Lütfen arkaya otur."
+  },
+  {
+    "id": 81,
+    "hanzi": "回",
+    "pinyin": "huí",
+    "meaning": "dönmek",
+    "category": "verb",
+    "example_zh": "我回家了。",
+    "example_pinyin": "Wǒ huí jiā le.",
+    "example_tr": "Eve döndüm."
+  },
+  {
+    "id": 82,
+    "hanzi": "会",
+    "pinyin": "huì",
+    "meaning": "-ebilmek",
+    "category": "verb",
+    "example_zh": "我会说汉语。",
+    "example_pinyin": "Wǒ huì shuō Hànyǔ.",
+    "example_tr": "Çince konuşabiliyorum."
+  },
+  {
+    "id": 83,
+    "hanzi": "火车",
+    "pinyin": "huǒchē",
+    "meaning": "tren",
+    "category": "noun",
+    "example_zh": "我坐火车。",
+    "example_pinyin": "Wǒ zuò huǒchē.",
+    "example_tr": "Trene biniyorum."
+  },
+  {
+    "id": 84,
+    "hanzi": "鸡蛋",
+    "pinyin": "jīdàn",
+    "meaning": "yumurta",
+    "category": "noun",
+    "example_zh": "我吃鸡蛋。",
+    "example_pinyin": "Wǒ chī jīdàn.",
+    "example_tr": "Yumurta yiyorum."
+  },
+  {
+    "id": 85,
+    "hanzi": "几",
+    "pinyin": "jǐ",
+    "meaning": "kaç; birkaç",
+    "category": "function",
+    "example_zh": "你有几个苹果？",
+    "example_pinyin": "Nǐ yǒu jǐ gè píngguǒ?",
+    "example_tr": "Kaç elman var?"
+  },
+  {
+    "id": 86,
+    "hanzi": "家",
+    "pinyin": "jiā",
+    "meaning": "ev, aile",
+    "category": "noun",
+    "example_zh": "我在家。",
+    "example_pinyin": "Wǒ zài jiā.",
+    "example_tr": "Evdeyim."
+  },
+  {
+    "id": 87,
+    "hanzi": "家人",
+    "pinyin": "jiārén",
+    "meaning": "aile üyesi",
+    "category": "noun",
+    "example_zh": "我爱我家人。",
+    "example_pinyin": "Wǒ ài wǒ jiārén.",
+    "example_tr": "Ailemi seviyorum."
+  },
+  {
+    "id": 88,
+    "hanzi": "见",
+    "pinyin": "jiàn",
+    "meaning": "görmek, görüşmek",
+    "category": "verb",
+    "example_zh": "明天见。",
+    "example_pinyin": "Míngtiān jiàn.",
+    "example_tr": "Yarın görüşürüz."
+  },
+  {
+    "id": 89,
+    "hanzi": "件",
+    "pinyin": "jiàn",
+    "meaning": "(eşya için ölçü sözcüğü)",
+    "category": "function",
+    "example_zh": "我买一件衣服。",
+    "example_pinyin": "Wǒ mǎi yí jiàn yīfu.",
+    "example_tr": "Bir kıyafet alıyorum."
+  },
+  {
+    "id": 90,
+    "hanzi": "饺子",
+    "pinyin": "jiǎozi",
+    "meaning": "mantı, jiaozi",
+    "category": "noun",
+    "example_zh": "我喜欢吃饺子。",
+    "example_pinyin": "Wǒ xǐhuan chī jiǎozi.",
+    "example_tr": "Jiaozi yemeyi seviyorum."
+  },
+  {
+    "id": 91,
+    "hanzi": "叫",
+    "pinyin": "jiào",
+    "meaning": "adı olmak; çağırmak",
+    "category": "verb",
+    "example_zh": "我叫小明。",
+    "example_pinyin": "Wǒ jiào Xiǎomíng.",
+    "example_tr": "Adım Xiaoming."
+  },
+  {
+    "id": 92,
+    "hanzi": "姐姐",
+    "pinyin": "jiějie",
+    "meaning": "abla",
+    "category": "noun",
+    "example_zh": "我姐姐是学生。",
+    "example_pinyin": "Wǒ jiějie shì xuéshēng.",
+    "example_tr": "Ablam öğrenci."
+  },
+  {
+    "id": 93,
+    "hanzi": "今年",
+    "pinyin": "jīnnián",
+    "meaning": "bu yıl",
+    "category": "noun",
+    "example_zh": "今年我十岁。",
+    "example_pinyin": "Jīnnián wǒ shí suì.",
+    "example_tr": "Bu yıl on yaşındayım."
+  },
+  {
+    "id": 94,
+    "hanzi": "今天",
+    "pinyin": "jīntiān",
+    "meaning": "bugün",
+    "category": "noun",
+    "example_zh": "今天我去学校。",
+    "example_pinyin": "Jīntiān wǒ qù xuéxiào.",
+    "example_tr": "Bugün okula gidiyorum."
+  },
+  {
+    "id": 95,
+    "hanzi": "九",
+    "pinyin": "jiǔ",
+    "meaning": "dokuz",
+    "category": "function",
+    "example_zh": "我有九个朋友。",
+    "example_pinyin": "Wǒ yǒu jiǔ gè péngyou.",
+    "example_tr": "Dokuz arkadaşım var."
+  },
+  {
+    "id": 96,
+    "hanzi": "觉得",
+    "pinyin": "juéde",
+    "meaning": "hissetmek, düşünmek",
+    "category": "verb",
+    "example_zh": "我觉得很好。",
+    "example_pinyin": "Wǒ juéde hěn hǎo.",
+    "example_tr": "Bence çok iyi."
+  },
+  {
+    "id": 97,
+    "hanzi": "开",
+    "pinyin": "kāi",
+    "meaning": "açmak",
+    "category": "verb",
+    "example_zh": "这个店九点开。",
+    "example_pinyin": "Zhège diàn jiǔ diǎn kāi.",
+    "example_tr": "Bu dükkân saat dokuzda açılıyor."
+  },
+  {
+    "id": 98,
+    "hanzi": "开车",
+    "pinyin": "kāichē",
+    "meaning": "araba kullanmak",
+    "category": "verb",
+    "example_zh": "我会开车。",
+    "example_pinyin": "Wǒ huì kāichē.",
+    "example_tr": "Araba kullanabiliyorum."
+  },
+  {
+    "id": 99,
+    "hanzi": "看",
+    "pinyin": "kàn",
+    "meaning": "bakmak",
+    "category": "verb",
+    "example_zh": "我看书。",
+    "example_pinyin": "Wǒ kàn shū.",
+    "example_tr": "Kitap okuyorum."
+  },
+  {
+    "id": 100,
+    "hanzi": "看病",
+    "pinyin": "kànbìng",
+    "meaning": "doktora gitmek",
+    "category": "verb",
+    "example_zh": "我去看病。",
+    "example_pinyin": "Wǒ qù kànbìng.",
+    "example_tr": "Doktora gidiyorum."
+  },
+  {
+    "id": 101,
+    "hanzi": "看见",
+    "pinyin": "kànjiàn",
+    "meaning": "görmek",
+    "category": "verb",
+    "example_zh": "我看见老师了。",
+    "example_pinyin": "Wǒ kànjiàn lǎoshī le.",
+    "example_tr": "Öğretmeni gördüm."
+  },
+  {
+    "id": 102,
+    "hanzi": "可以",
+    "pinyin": "kěyǐ",
+    "meaning": "-ebilir; olur",
+    "category": "verb",
+    "example_zh": "我可以坐这儿吗？",
+    "example_pinyin": "Wǒ kěyǐ zuò zhèr ma?",
+    "example_tr": "Buraya oturabilir miyim?"
+  },
+  {
+    "id": 103,
+    "hanzi": "课",
+    "pinyin": "kè",
+    "meaning": "ders",
+    "category": "noun",
+    "example_zh": "我有汉语课。",
+    "example_pinyin": "Wǒ yǒu Hànyǔ kè.",
+    "example_tr": "Çince dersim var."
+  },
+  {
+    "id": 104,
+    "hanzi": "口",
+    "pinyin": "kǒu",
+    "meaning": "ağız; (aile üyesi için ölçü)",
+    "category": "noun",
+    "example_zh": "我家有三口人。",
+    "example_pinyin": "Wǒ jiā yǒu sān kǒu rén.",
+    "example_tr": "Ailemiz üç kişi."
+  },
+  {
+    "id": 105,
+    "hanzi": "块",
+    "pinyin": "kuài",
+    "meaning": "parça; yuan",
+    "category": "function",
+    "example_zh": "这个十块钱。",
+    "example_pinyin": "Zhège shí kuài qián.",
+    "example_tr": "Bu on yuan."
+  },
+  {
+    "id": 106,
+    "hanzi": "来",
+    "pinyin": "lái",
+    "meaning": "gelmek",
+    "category": "verb",
+    "example_zh": "请来我家。",
+    "example_pinyin": "Qǐng lái wǒ jiā.",
+    "example_tr": "Lütfen evime gel."
+  },
+  {
+    "id": 107,
+    "hanzi": "老师",
+    "pinyin": "lǎoshī",
+    "meaning": "öğretmen",
+    "category": "noun",
+    "example_zh": "她是我的老师。",
+    "example_pinyin": "Tā shì wǒ de lǎoshī.",
+    "example_tr": "O benim öğretmenim."
+  },
+  {
+    "id": 108,
+    "hanzi": "了",
+    "pinyin": "le",
+    "meaning": "(tamamlanmış eylem edatı)",
+    "category": "function",
+    "example_zh": "我吃了饭。",
+    "example_pinyin": "Wǒ chī le fàn.",
+    "example_tr": "Yemeği yedim."
+  },
+  {
+    "id": 109,
+    "hanzi": "冷",
+    "pinyin": "lěng",
+    "meaning": "soğuk",
+    "category": "adjective",
+    "example_zh": "今天很冷。",
+    "example_pinyin": "Jīntiān hěn lěng.",
+    "example_tr": "Bugün çok soğuk."
+  },
+  {
+    "id": 110,
+    "hanzi": "里",
+    "pinyin": "lǐ",
+    "meaning": "iç, içinde",
+    "category": "noun",
+    "example_zh": "杯子里有水。",
+    "example_pinyin": "Bēizi lǐ yǒu shuǐ.",
+    "example_tr": "Bardakta su var."
+  },
+  {
+    "id": 111,
+    "hanzi": "两",
+    "pinyin": "liǎng",
+    "meaning": "iki (nesne sayarken)",
+    "category": "function",
+    "example_zh": "我有两本书。",
+    "example_pinyin": "Wǒ yǒu liǎng běn shū.",
+    "example_tr": "İki kitabım var."
+  },
+  {
+    "id": 112,
+    "hanzi": "零",
+    "pinyin": "líng",
+    "meaning": "sıfır",
+    "category": "function",
+    "example_zh": "这个是零。",
+    "example_pinyin": "Zhège shì líng.",
+    "example_tr": "Bu sıfır."
+  },
+  {
+    "id": 113,
+    "hanzi": "六",
+    "pinyin": "liù",
+    "meaning": "altı",
+    "category": "function",
+    "example_zh": "我有六个苹果。",
+    "example_pinyin": "Wǒ yǒu liù gè píngguǒ.",
+    "example_tr": "Altı elmam var."
+  },
+  {
+    "id": 114,
+    "hanzi": "妈妈",
+    "pinyin": "māma",
+    "meaning": "anne",
+    "category": "noun",
+    "example_zh": "我妈妈在家。",
+    "example_pinyin": "Wǒ māma zài jiā.",
+    "example_tr": "Annem evde."
+  },
+  {
+    "id": 115,
+    "hanzi": "吗",
+    "pinyin": "ma",
+    "meaning": "(soru edatı)",
+    "category": "function",
+    "example_zh": "你好吗？",
+    "example_pinyin": "Nǐ hǎo ma?",
+    "example_tr": "Nasılsın?"
+  },
+  {
+    "id": 116,
+    "hanzi": "买",
+    "pinyin": "mǎi",
+    "meaning": "satın almak",
+    "category": "verb",
+    "example_zh": "我买一个杯子。",
+    "example_pinyin": "Wǒ mǎi yí gè bēizi.",
+    "example_tr": "Bir bardak alıyorum."
+  },
+  {
+    "id": 117,
+    "hanzi": "卖",
+    "pinyin": "mài",
+    "meaning": "satmak",
+    "category": "verb",
+    "example_zh": "他卖水果。",
+    "example_pinyin": "Tā mài shuǐguǒ.",
+    "example_tr": "Meyve satıyor."
+  },
+  {
+    "id": 118,
+    "hanzi": "忙",
+    "pinyin": "máng",
+    "meaning": "meşgul",
+    "category": "adjective",
+    "example_zh": "我今天很忙。",
+    "example_pinyin": "Wǒ jīntiān hěn máng.",
+    "example_tr": "Bugün çok meşgulüm."
+  },
+  {
+    "id": 119,
+    "hanzi": "猫",
+    "pinyin": "māo",
+    "meaning": "kedi",
+    "category": "noun",
+    "example_zh": "我有一只猫。",
+    "example_pinyin": "Wǒ yǒu yì zhī māo.",
+    "example_tr": "Bir kedim var."
+  },
+  {
+    "id": 120,
+    "hanzi": "没关系",
+    "pinyin": "méi guānxi",
+    "meaning": "önemli değil, sorun yok",
+    "category": "function",
+    "example_zh": "没关系。",
+    "example_pinyin": "Méi guānxi.",
+    "example_tr": "Sorun değil."
+  },
+  {
+    "id": 121,
+    "hanzi": "没事",
+    "pinyin": "méishì",
+    "meaning": "sorun değil; işim yok",
+    "category": "verb",
+    "example_zh": "我没事。",
+    "example_pinyin": "Wǒ méishì.",
+    "example_tr": "Bir şeyim yok."
+  },
+  {
+    "id": 122,
+    "hanzi": "没有",
+    "pinyin": "méiyǒu",
+    "meaning": "sahip olmamak; -medi",
+    "category": "verb",
+    "example_zh": "我没有钱。",
+    "example_pinyin": "Wǒ méiyǒu qián.",
+    "example_tr": "Param yok."
+  },
+  {
+    "id": 123,
+    "hanzi": "妹妹",
+    "pinyin": "mèimei",
+    "meaning": "kız kardeş (küçük)",
+    "category": "noun",
+    "example_zh": "我妹妹是学生。",
+    "example_pinyin": "Wǒ mèimei shì xuéshēng.",
+    "example_tr": "Kız kardeşim öğrenci."
+  },
+  {
+    "id": 124,
+    "hanzi": "们",
+    "pinyin": "men",
+    "meaning": "(çoğul eki)",
+    "category": "function",
+    "example_zh": "老师们好。",
+    "example_pinyin": "Lǎoshīmen hǎo.",
+    "example_tr": "Merhaba öğretmenler."
+  },
+  {
+    "id": 125,
+    "hanzi": "米饭",
+    "pinyin": "mǐfàn",
+    "meaning": "pilav, pirinç",
+    "category": "noun",
+    "example_zh": "我喜欢吃米饭。",
+    "example_pinyin": "Wǒ xǐhuan chī mǐfàn.",
+    "example_tr": "Pilav yemeyi seviyorum."
+  },
+  {
+    "id": 126,
+    "hanzi": "面包",
+    "pinyin": "miànbāo",
+    "meaning": "ekmek",
+    "category": "noun",
+    "example_zh": "我想吃面包。",
+    "example_pinyin": "Wǒ xiǎng chī miànbāo.",
+    "example_tr": "Ekmek yemek istiyorum."
+  },
+  {
+    "id": 127,
+    "hanzi": "面条儿",
+    "pinyin": "miàntiáor",
+    "meaning": "erişte",
+    "category": "noun",
+    "example_zh": "我吃面条儿。",
+    "example_pinyin": "Wǒ chī miàntiáor.",
+    "example_tr": "Erişte yiyorum."
+  },
+  {
+    "id": 128,
+    "hanzi": "明年",
+    "pinyin": "míngnián",
+    "meaning": "gelecek yıl",
+    "category": "noun",
+    "example_zh": "明年我去中国。",
+    "example_pinyin": "Míngnián wǒ qù Zhōngguó.",
+    "example_tr": "Gelecek yıl Çin'e gidiyorum."
+  },
+  {
+    "id": 129,
+    "hanzi": "明天",
+    "pinyin": "míngtiān",
+    "meaning": "yarın",
+    "category": "noun",
+    "example_zh": "明天见。",
+    "example_pinyin": "Míngtiān jiàn.",
+    "example_tr": "Yarın görüşürüz."
+  },
+  {
+    "id": 130,
+    "hanzi": "名字",
+    "pinyin": "míngzi",
+    "meaning": "isim",
+    "category": "noun",
+    "example_zh": "你叫什么名字？",
+    "example_pinyin": "Nǐ jiào shénme míngzi?",
+    "example_tr": "Adın ne?"
+  },
+  {
+    "id": 131,
+    "hanzi": "哪",
+    "pinyin": "nǎ",
+    "meaning": "hangi",
+    "category": "function",
+    "example_zh": "你是哪国人？",
+    "example_pinyin": "Nǐ shì nǎ guó rén?",
+    "example_tr": "Hangi ülkedensin?"
+  },
+  {
+    "id": 132,
+    "hanzi": "哪个",
+    "pinyin": "nǎge",
+    "meaning": "hangisi",
+    "category": "function",
+    "example_zh": "你要哪个？",
+    "example_pinyin": "Nǐ yào nǎge?",
+    "example_tr": "Hangisini istiyorsun?"
+  },
+  {
+    "id": 133,
+    "hanzi": "哪里",
+    "pinyin": "nǎlǐ",
+    "meaning": "nerede",
+    "category": "function",
+    "example_zh": "你在哪里？",
+    "example_pinyin": "Nǐ zài nǎlǐ?",
+    "example_tr": "Neredesin?"
+  },
+  {
+    "id": 134,
+    "hanzi": "哪儿",
+    "pinyin": "nǎr",
+    "meaning": "nerede",
+    "category": "function",
+    "example_zh": "你去哪儿？",
+    "example_pinyin": "Nǐ qù nǎr?",
+    "example_tr": "Nereye gidiyorsun?"
+  },
+  {
+    "id": 135,
+    "hanzi": "哪些",
+    "pinyin": "nǎxiē",
+    "meaning": "hangileri",
+    "category": "function",
+    "example_zh": "你要哪些？",
+    "example_pinyin": "Nǐ yào nǎxiē?",
+    "example_tr": "Hangilerini istiyorsun?"
+  },
+  {
+    "id": 136,
+    "hanzi": "那",
+    "pinyin": "nà",
+    "meaning": "şu, o",
+    "category": "function",
+    "example_zh": "那是我的书。",
+    "example_pinyin": "Nà shì wǒ de shū.",
+    "example_tr": "Şu benim kitabım."
+  },
+  {
+    "id": 137,
+    "hanzi": "那边",
+    "pinyin": "nàbiān",
+    "meaning": "orası, o taraf",
+    "category": "function",
+    "example_zh": "商店在那边。",
+    "example_pinyin": "Shāngdiàn zài nàbiān.",
+    "example_tr": "Mağaza o tarafta."
+  },
+  {
+    "id": 138,
+    "hanzi": "那个",
+    "pinyin": "nàge",
+    "meaning": "şu, o (şey)",
+    "category": "function",
+    "example_zh": "那个是我哥哥。",
+    "example_pinyin": "Nàge shì wǒ gēge.",
+    "example_tr": "Şu benim ağabeyim."
+  },
+  {
+    "id": 139,
+    "hanzi": "那里",
+    "pinyin": "nàlǐ",
+    "meaning": "orada",
+    "category": "function",
+    "example_zh": "我住在那里。",
+    "example_pinyin": "Wǒ zhù zài nàlǐ.",
+    "example_tr": "Orada oturuyorum."
+  },
+  {
+    "id": 140,
+    "hanzi": "那儿",
+    "pinyin": "nàr",
+    "meaning": "orada",
+    "category": "function",
+    "example_zh": "他在那儿。",
+    "example_pinyin": "Tā zài nàr.",
+    "example_tr": "O orada."
+  },
+  {
+    "id": 141,
+    "hanzi": "那些",
+    "pinyin": "nàxiē",
+    "meaning": "şunlar, onlar",
+    "category": "function",
+    "example_zh": "那些是苹果。",
+    "example_pinyin": "Nàxiē shì píngguǒ.",
+    "example_tr": "Şunlar elma."
+  },
+  {
+    "id": 142,
+    "hanzi": "男",
+    "pinyin": "nán",
+    "meaning": "erkek",
+    "category": "adjective",
+    "example_zh": "他是男的。",
+    "example_pinyin": "Tā shì nán de.",
+    "example_tr": "O erkek."
+  },
+  {
+    "id": 143,
+    "hanzi": "男朋友",
+    "pinyin": "nánpéngyou",
+    "meaning": "erkek arkadaş",
+    "category": "noun",
+    "example_zh": "他是我男朋友。",
+    "example_pinyin": "Tā shì wǒ nánpéngyou.",
+    "example_tr": "O benim erkek arkadaşım."
+  },
+  {
+    "id": 144,
+    "hanzi": "呢",
+    "pinyin": "ne",
+    "meaning": "(soru veya devam edatı)",
+    "category": "function",
+    "example_zh": "你呢？",
+    "example_pinyin": "Nǐ ne?",
+    "example_tr": "Ya sen?"
+  },
+  {
+    "id": 145,
+    "hanzi": "能",
+    "pinyin": "néng",
+    "meaning": "-ebilmek",
+    "category": "verb",
+    "example_zh": "我能去吗？",
+    "example_pinyin": "Wǒ néng qù ma?",
+    "example_tr": "Gidebilir miyim?"
+  },
+  {
+    "id": 146,
+    "hanzi": "你",
+    "pinyin": "nǐ",
+    "meaning": "sen",
+    "category": "function",
+    "example_zh": "你是学生吗？",
+    "example_pinyin": "Nǐ shì xuéshēng ma?",
+    "example_tr": "Öğrenci misin?"
+  },
+  {
+    "id": 147,
+    "hanzi": "你好",
+    "pinyin": "nǐ hǎo",
+    "meaning": "merhaba",
+    "category": "function",
+    "example_zh": "你好，我是学生。",
+    "example_pinyin": "Nǐ hǎo, wǒ shì xuéshēng.",
+    "example_tr": "Merhaba, ben öğrenciyim."
+  },
+  {
+    "id": 148,
+    "hanzi": "你们",
+    "pinyin": "nǐmen",
+    "meaning": "siz",
+    "category": "function",
+    "example_zh": "你们好。",
+    "example_pinyin": "Nǐmen hǎo.",
+    "example_tr": "Merhaba."
+  },
+  {
+    "id": 149,
+    "hanzi": "年",
+    "pinyin": "nián",
+    "meaning": "yıl",
+    "category": "noun",
+    "example_zh": "我学汉语一年了。",
+    "example_pinyin": "Wǒ xué Hànyǔ yì nián le.",
+    "example_tr": "Bir yıldır Çince öğreniyorum."
+  },
+  {
+    "id": 150,
+    "hanzi": "您",
+    "pinyin": "nín",
+    "meaning": "siz (saygı)",
+    "category": "function",
+    "example_zh": "您好。",
+    "example_pinyin": "Nín hǎo.",
+    "example_tr": "Merhaba."
+  },
+  {
+    "id": 151,
+    "hanzi": "牛奶",
+    "pinyin": "niúnǎi",
+    "meaning": "süt",
+    "category": "noun",
+    "example_zh": "我喝牛奶。",
+    "example_pinyin": "Wǒ hē niúnǎi.",
+    "example_tr": "Süt içiyorum."
+  },
+  {
+    "id": 152,
+    "hanzi": "女",
+    "pinyin": "nǚ",
+    "meaning": "kadın, dişi",
+    "category": "adjective",
+    "example_zh": "她是女的。",
+    "example_pinyin": "Tā shì nǚ de.",
+    "example_tr": "O kadın."
+  },
+  {
+    "id": 153,
+    "hanzi": "女儿",
+    "pinyin": "nǚ'ér",
+    "meaning": "kız evlat",
+    "category": "noun",
+    "example_zh": "她是我女儿。",
+    "example_pinyin": "Tā shì wǒ nǚ'ér.",
+    "example_tr": "O benim kızım."
+  },
+  {
+    "id": 154,
+    "hanzi": "女朋友",
+    "pinyin": "nǚpéngyou",
+    "meaning": "kız arkadaş",
+    "category": "noun",
+    "example_zh": "她是我女朋友。",
+    "example_pinyin": "Tā shì wǒ nǚpéngyou.",
+    "example_tr": "O benim kız arkadaşım."
+  },
+  {
+    "id": 155,
+    "hanzi": "女士",
+    "pinyin": "nǚshì",
+    "meaning": "hanımefendi",
+    "category": "noun",
+    "example_zh": "女士，您好。",
+    "example_pinyin": "Nǚshì, nín hǎo.",
+    "example_tr": "Merhaba hanımefendi."
+  },
+  {
+    "id": 156,
+    "hanzi": "朋友",
+    "pinyin": "péngyou",
+    "meaning": "arkadaş",
+    "category": "noun",
+    "example_zh": "他是我的朋友。",
+    "example_pinyin": "Tā shì wǒ de péngyou.",
+    "example_tr": "O benim arkadaşım."
+  },
+  {
+    "id": 157,
+    "hanzi": "便宜",
+    "pinyin": "piányi",
+    "meaning": "ucuz",
+    "category": "adjective",
+    "example_zh": "这个很便宜。",
+    "example_pinyin": "Zhège hěn piányi.",
+    "example_tr": "Bu çok ucuz."
+  },
+  {
+    "id": 158,
+    "hanzi": "漂亮",
+    "pinyin": "piàoliang",
+    "meaning": "güzel",
+    "category": "adjective",
+    "example_zh": "她很漂亮。",
+    "example_pinyin": "Tā hěn piàoliang.",
+    "example_tr": "O çok güzel."
+  },
+  {
+    "id": 159,
+    "hanzi": "苹果",
+    "pinyin": "píngguǒ",
+    "meaning": "elma",
+    "category": "noun",
+    "example_zh": "我吃苹果。",
+    "example_pinyin": "Wǒ chī píngguǒ.",
+    "example_tr": "Elma yiyorum."
+  },
+  {
+    "id": 160,
+    "hanzi": "七",
+    "pinyin": "qī",
+    "meaning": "yedi",
+    "category": "function",
+    "example_zh": "我有七本书。",
+    "example_pinyin": "Wǒ yǒu qī běn shū.",
+    "example_tr": "Yedi kitabım var."
+  },
+  {
+    "id": 161,
+    "hanzi": "起床",
+    "pinyin": "qǐchuáng",
+    "meaning": "yataktan kalkmak",
+    "category": "verb",
+    "example_zh": "我七点起床。",
+    "example_pinyin": "Wǒ qī diǎn qǐchuáng.",
+    "example_tr": "Saat yedide kalkıyorum."
+  },
+  {
+    "id": 162,
+    "hanzi": "千",
+    "pinyin": "qiān",
+    "meaning": "bin",
+    "category": "function",
+    "example_zh": "这个一千块。",
+    "example_pinyin": "Zhège yìqiān kuài.",
+    "example_tr": "Bu bin yuan."
+  },
+  {
+    "id": 163,
+    "hanzi": "前",
+    "pinyin": "qián",
+    "meaning": "ön; önce",
+    "category": "noun",
+    "example_zh": "学校在前边。",
+    "example_pinyin": "Xuéxiào zài qiánbian.",
+    "example_tr": "Okul önde."
+  },
+  {
+    "id": 164,
+    "hanzi": "钱",
+    "pinyin": "qián",
+    "meaning": "para",
+    "category": "noun",
+    "example_zh": "我没有钱。",
+    "example_pinyin": "Wǒ méiyǒu qián.",
+    "example_tr": "Param yok."
+  },
+  {
+    "id": 165,
+    "hanzi": "请",
+    "pinyin": "qǐng",
+    "meaning": "lütfen; davet etmek",
+    "category": "verb",
+    "example_zh": "请坐。",
+    "example_pinyin": "Qǐng zuò.",
+    "example_tr": "Lütfen oturun."
+  },
+  {
+    "id": 166,
+    "hanzi": "请问",
+    "pinyin": "qǐngwèn",
+    "meaning": "sorabilir miyim",
+    "category": "verb",
+    "example_zh": "请问，你是老师吗？",
+    "example_pinyin": "Qǐngwèn, nǐ shì lǎoshī ma?",
+    "example_tr": "Afedersiniz, öğretmen misiniz?"
+  },
+  {
+    "id": 167,
+    "hanzi": "去",
+    "pinyin": "qù",
+    "meaning": "gitmek",
+    "category": "verb",
+    "example_zh": "我去学校。",
+    "example_pinyin": "Wǒ qù xuéxiào.",
+    "example_tr": "Okula gidiyorum."
+  },
+  {
+    "id": 168,
+    "hanzi": "去年",
+    "pinyin": "qùnián",
+    "meaning": "geçen yıl",
+    "category": "noun",
+    "example_zh": "去年我在中国。",
+    "example_pinyin": "Qùnián wǒ zài Zhōngguó.",
+    "example_tr": "Geçen yıl Çin'deydim."
+  },
+  {
+    "id": 169,
+    "hanzi": "热",
+    "pinyin": "rè",
+    "meaning": "sıcak",
+    "category": "adjective",
+    "example_zh": "今天很热。",
+    "example_pinyin": "Jīntiān hěn rè.",
+    "example_tr": "Bugün çok sıcak."
+  },
+  {
+    "id": 170,
+    "hanzi": "人",
+    "pinyin": "rén",
+    "meaning": "insan, kişi",
+    "category": "noun",
+    "example_zh": "他是中国人。",
+    "example_pinyin": "Tā shì Zhōngguó rén.",
+    "example_tr": "O Çinli."
+  },
+  {
+    "id": 171,
+    "hanzi": "认识",
+    "pinyin": "rènshi",
+    "meaning": "tanımak",
+    "category": "verb",
+    "example_zh": "我认识他。",
+    "example_pinyin": "Wǒ rènshi tā.",
+    "example_tr": "Onu tanıyorum."
+  },
+  {
+    "id": 172,
+    "hanzi": "日",
+    "pinyin": "rì",
+    "meaning": "gün",
+    "category": "function",
+    "example_zh": "我工作三日。",
+    "example_pinyin": "Wǒ gōngzuò sān rì.",
+    "example_tr": "Üç gün çalışıyorum."
+  },
+  {
+    "id": 173,
+    "hanzi": "三",
+    "pinyin": "sān",
+    "meaning": "üç",
+    "category": "function",
+    "example_zh": "我家有三口人。",
+    "example_pinyin": "Wǒ jiā yǒu sān kǒu rén.",
+    "example_tr": "Ailemiz üç kişi."
+  },
+  {
+    "id": 174,
+    "hanzi": "商店",
+    "pinyin": "shāngdiàn",
+    "meaning": "mağaza, dükkân",
+    "category": "noun",
+    "example_zh": "我去商店。",
+    "example_pinyin": "Wǒ qù shāngdiàn.",
+    "example_tr": "Mağazaya gidiyorum."
+  },
+  {
+    "id": 175,
+    "hanzi": "上",
+    "pinyin": "shàng",
+    "meaning": "üst; çıkmak",
+    "category": "noun",
+    "example_zh": "书在桌子上。",
+    "example_pinyin": "Shū zài zhuōzi shàng.",
+    "example_tr": "Kitap masanın üstünde."
+  },
+  {
+    "id": 176,
+    "hanzi": "上班",
+    "pinyin": "shàngbān",
+    "meaning": "işe gitmek",
+    "category": "verb",
+    "example_zh": "我爸爸上班。",
+    "example_pinyin": "Wǒ bàba shàngbān.",
+    "example_tr": "Babam işe gidiyor."
+  },
+  {
+    "id": 177,
+    "hanzi": "上课",
+    "pinyin": "shàngkè",
+    "meaning": "derse girmek",
+    "category": "verb",
+    "example_zh": "我们八点上课。",
+    "example_pinyin": "Wǒmen bā diǎn shàngkè.",
+    "example_tr": "Saat sekizde derse giriyoruz."
+  },
+  {
+    "id": 178,
+    "hanzi": "上午",
+    "pinyin": "shàngwǔ",
+    "meaning": "sabah (öğlene kadar)",
+    "category": "noun",
+    "example_zh": "我上午学习。",
+    "example_pinyin": "Wǒ shàngwǔ xuéxí.",
+    "example_tr": "Sabah ders çalışıyorum."
+  },
+  {
+    "id": 179,
+    "hanzi": "上学",
+    "pinyin": "shàngxué",
+    "meaning": "okula gitmek",
+    "category": "verb",
+    "example_zh": "我七点上学。",
+    "example_pinyin": "Wǒ qī diǎn shàngxué.",
+    "example_tr": "Saat yedide okula gidiyorum."
+  },
+  {
+    "id": 180,
+    "hanzi": "少",
+    "pinyin": "shǎo",
+    "meaning": "az",
+    "category": "adjective",
+    "example_zh": "这里人很少。",
+    "example_pinyin": "Zhèlǐ rén hěn shǎo.",
+    "example_tr": "Burada az insan var."
+  },
+  {
+    "id": 181,
+    "hanzi": "谁",
+    "pinyin": "shéi / shuí",
+    "meaning": "kim",
+    "category": "function",
+    "example_zh": "他是谁？",
+    "example_pinyin": "Tā shì shéi?",
+    "example_tr": "O kim?"
+  },
+  {
+    "id": 182,
+    "hanzi": "什么",
+    "pinyin": "shénme",
+    "meaning": "ne",
+    "category": "function",
+    "example_zh": "这是什么？",
+    "example_pinyin": "Zhè shì shénme?",
+    "example_tr": "Bu ne?"
+  },
+  {
+    "id": 183,
+    "hanzi": "生病",
+    "pinyin": "shēngbìng",
+    "meaning": "hastalanmak",
+    "category": "verb",
+    "example_zh": "我生病了。",
+    "example_pinyin": "Wǒ shēngbìng le.",
+    "example_tr": "Hastalandım."
+  },
+  {
+    "id": 184,
+    "hanzi": "十",
+    "pinyin": "shí",
+    "meaning": "on",
+    "category": "function",
+    "example_zh": "我十岁。",
+    "example_pinyin": "Wǒ shí suì.",
+    "example_tr": "On yaşındayım."
+  },
+  {
+    "id": 185,
+    "hanzi": "时候",
+    "pinyin": "shíhou",
+    "meaning": "an, zaman",
+    "category": "noun",
+    "example_zh": "你什么时候去？",
+    "example_pinyin": "Nǐ shénme shíhou qù?",
+    "example_tr": "Ne zaman gidiyorsun?"
+  },
+  {
+    "id": 186,
+    "hanzi": "时间",
+    "pinyin": "shíjiān",
+    "meaning": "zaman, süre",
+    "category": "noun",
+    "example_zh": "我没有时间。",
+    "example_pinyin": "Wǒ méiyǒu shíjiān.",
+    "example_tr": "Vaktim yok."
+  },
+  {
+    "id": 187,
+    "hanzi": "事",
+    "pinyin": "shì",
+    "meaning": "iş, mesele",
+    "category": "noun",
+    "example_zh": "这是我的事。",
+    "example_pinyin": "Zhè shì wǒ de shì.",
+    "example_tr": "Bu benim işim."
+  },
+  {
+    "id": 188,
+    "hanzi": "是",
+    "pinyin": "shì",
+    "meaning": "olmak",
+    "category": "verb",
+    "example_zh": "我是学生。",
+    "example_pinyin": "Wǒ shì xuéshēng.",
+    "example_tr": "Öğrenciyim."
+  },
+  {
+    "id": 189,
+    "hanzi": "手机",
+    "pinyin": "shǒujī",
+    "meaning": "cep telefonu",
+    "category": "noun",
+    "example_zh": "这是我的手机。",
+    "example_pinyin": "Zhè shì wǒ de shǒujī.",
+    "example_tr": "Bu benim cep telefonum."
+  },
+  {
+    "id": 190,
+    "hanzi": "书",
+    "pinyin": "shū",
+    "meaning": "kitap",
+    "category": "noun",
+    "example_zh": "这是一本书。",
+    "example_pinyin": "Zhè shì yì běn shū.",
+    "example_tr": "Bu bir kitap."
+  },
+  {
+    "id": 191,
+    "hanzi": "书店",
+    "pinyin": "shūdiàn",
+    "meaning": "kitapçı",
+    "category": "noun",
+    "example_zh": "我去书店。",
+    "example_pinyin": "Wǒ qù shūdiàn.",
+    "example_tr": "Kitapçıya gidiyorum."
+  },
+  {
+    "id": 192,
+    "hanzi": "水",
+    "pinyin": "shuǐ",
+    "meaning": "su",
+    "category": "noun",
+    "example_zh": "我想喝水。",
+    "example_pinyin": "Wǒ xiǎng hē shuǐ.",
+    "example_tr": "Su içmek istiyorum."
+  },
+  {
+    "id": 193,
+    "hanzi": "水果",
+    "pinyin": "shuǐguǒ",
+    "meaning": "meyve",
+    "category": "noun",
+    "example_zh": "我喜欢水果。",
+    "example_pinyin": "Wǒ xǐhuan shuǐguǒ.",
+    "example_tr": "Meyve seviyorum."
+  },
+  {
+    "id": 194,
+    "hanzi": "睡",
+    "pinyin": "shuì",
+    "meaning": "uyumak",
+    "category": "verb",
+    "example_zh": "我很想睡。",
+    "example_pinyin": "Wǒ hěn xiǎng shuì.",
+    "example_tr": "Çok uykum var."
+  },
+  {
+    "id": 195,
+    "hanzi": "睡觉",
+    "pinyin": "shuìjiào",
+    "meaning": "uyumak",
+    "category": "verb",
+    "example_zh": "我十点睡觉。",
+    "example_pinyin": "Wǒ shí diǎn shuìjiào.",
+    "example_tr": "Saat onda uyuyorum."
+  },
+  {
+    "id": 196,
+    "hanzi": "说",
+    "pinyin": "shuō",
+    "meaning": "söylemek, konuşmak",
+    "category": "verb",
+    "example_zh": "请说汉语。",
+    "example_pinyin": "Qǐng shuō Hànyǔ.",
+    "example_tr": "Lütfen Çince konuşun."
+  },
+  {
+    "id": 197,
+    "hanzi": "说话",
+    "pinyin": "shuōhuà",
+    "meaning": "konuşmak",
+    "category": "verb",
+    "example_zh": "他在说话。",
+    "example_pinyin": "Tā zài shuōhuà.",
+    "example_tr": "Konuşuyor."
+  },
+  {
+    "id": 198,
+    "hanzi": "四",
+    "pinyin": "sì",
+    "meaning": "dört",
+    "category": "function",
+    "example_zh": "我有四本书。",
+    "example_pinyin": "Wǒ yǒu sì běn shū.",
+    "example_tr": "Dört kitabım var."
+  },
+  {
+    "id": 199,
+    "hanzi": "岁",
+    "pinyin": "suì",
+    "meaning": "yaş",
+    "category": "function",
+    "example_zh": "我二十岁。",
+    "example_pinyin": "Wǒ èrshí suì.",
+    "example_tr": "Yirmi yaşındayım."
+  },
+  {
+    "id": 200,
+    "hanzi": "他",
+    "pinyin": "tā",
+    "meaning": "o (erkek)",
+    "category": "function",
+    "example_zh": "他是我哥哥。",
+    "example_pinyin": "Tā shì wǒ gēge.",
+    "example_tr": "O benim ağabeyim."
+  },
+  {
+    "id": 201,
+    "hanzi": "它",
+    "pinyin": "tā",
+    "meaning": "o (hayvan veya nesne)",
+    "category": "function",
+    "example_zh": "它是我的猫。",
+    "example_pinyin": "Tā shì wǒ de māo.",
+    "example_tr": "O benim kedim."
+  },
+  {
+    "id": 202,
+    "hanzi": "她",
+    "pinyin": "tā",
+    "meaning": "o (kadın)",
+    "category": "function",
+    "example_zh": "她是我姐姐。",
+    "example_pinyin": "Tā shì wǒ jiějie.",
+    "example_tr": "O benim ablam."
+  },
+  {
+    "id": 203,
+    "hanzi": "他们",
+    "pinyin": "tāmen",
+    "meaning": "onlar (erkek veya karışık)",
+    "category": "function",
+    "example_zh": "他们是学生。",
+    "example_pinyin": "Tāmen shì xuéshēng.",
+    "example_tr": "Onlar öğrenci."
+  },
+  {
+    "id": 204,
+    "hanzi": "它们",
+    "pinyin": "tāmen",
+    "meaning": "onlar (hayvan veya nesne)",
+    "category": "function",
+    "example_zh": "它们是狗。",
+    "example_pinyin": "Tāmen shì gǒu.",
+    "example_tr": "Onlar köpek."
+  },
+  {
+    "id": 205,
+    "hanzi": "她们",
+    "pinyin": "tāmen",
+    "meaning": "onlar (kadın)",
+    "category": "function",
+    "example_zh": "她们是老师。",
+    "example_pinyin": "Tāmen shì lǎoshī.",
+    "example_tr": "Onlar öğretmen."
+  },
+  {
+    "id": 206,
+    "hanzi": "太",
+    "pinyin": "tài",
+    "meaning": "çok, aşırı",
+    "category": "adverb",
+    "example_zh": "太贵了。",
+    "example_pinyin": "Tài guì le.",
+    "example_tr": "Çok pahalı."
+  },
+  {
+    "id": 207,
+    "hanzi": "天",
+    "pinyin": "tiān",
+    "meaning": "gün; gök",
+    "category": "noun",
+    "example_zh": "我在家一天。",
+    "example_pinyin": "Wǒ zài jiā yì tiān.",
+    "example_tr": "Bir gün evdeyim."
+  },
+  {
+    "id": 208,
+    "hanzi": "天气",
+    "pinyin": "tiānqì",
+    "meaning": "hava durumu",
+    "category": "noun",
+    "example_zh": "今天天气很好。",
+    "example_pinyin": "Jīntiān tiānqì hěn hǎo.",
+    "example_tr": "Bugün hava çok iyi."
+  },
+  {
+    "id": 209,
+    "hanzi": "听",
+    "pinyin": "tīng",
+    "meaning": "dinlemek",
+    "category": "verb",
+    "example_zh": "请听我说。",
+    "example_pinyin": "Qǐng tīng wǒ shuō.",
+    "example_tr": "Lütfen beni dinleyin."
+  },
+  {
+    "id": 210,
+    "hanzi": "听见",
+    "pinyin": "tīngjiàn",
+    "meaning": "duymak",
+    "category": "verb",
+    "example_zh": "我听见你了。",
+    "example_pinyin": "Wǒ tīngjiàn nǐ le.",
+    "example_tr": "Seni duydum."
+  },
+  {
+    "id": 211,
+    "hanzi": "同学",
+    "pinyin": "tóngxué",
+    "meaning": "sınıf arkadaşı",
+    "category": "noun",
+    "example_zh": "他是我同学。",
+    "example_pinyin": "Tā shì wǒ tóngxué.",
+    "example_tr": "O benim sınıf arkadaşım."
+  },
+  {
+    "id": 212,
+    "hanzi": "外",
+    "pinyin": "wài",
+    "meaning": "dış, dışarı",
+    "category": "noun",
+    "example_zh": "我家在学校外。",
+    "example_pinyin": "Wǒ jiā zài xuéxiào wài.",
+    "example_tr": "Evim okulun dışında."
+  },
+  {
+    "id": 213,
+    "hanzi": "外边",
+    "pinyin": "wàibian",
+    "meaning": "dışarı",
+    "category": "noun",
+    "example_zh": "我们在外边。",
+    "example_pinyin": "Wǒmen zài wàibian.",
+    "example_tr": "Dışarıdayız."
+  },
+  {
+    "id": 214,
+    "hanzi": "玩",
+    "pinyin": "wán",
+    "meaning": "oynamak",
+    "category": "verb",
+    "example_zh": "我喜欢玩。",
+    "example_pinyin": "Wǒ xǐhuan wán.",
+    "example_tr": "Oynamayı seviyorum."
+  },
+  {
+    "id": 215,
+    "hanzi": "晚",
+    "pinyin": "wǎn",
+    "meaning": "geç",
+    "category": "adjective",
+    "example_zh": "我来晚了。",
+    "example_pinyin": "Wǒ lái wǎn le.",
+    "example_tr": "Geç geldim."
+  },
+  {
+    "id": 216,
+    "hanzi": "晚饭",
+    "pinyin": "wǎnfàn",
+    "meaning": "akşam yemeği",
+    "category": "noun",
+    "example_zh": "我们吃晚饭。",
+    "example_pinyin": "Wǒmen chī wǎnfàn.",
+    "example_tr": "Akşam yemeği yiyoruz."
+  },
+  {
+    "id": 217,
+    "hanzi": "晚上",
+    "pinyin": "wǎnshang",
+    "meaning": "akşam",
+    "category": "noun",
+    "example_zh": "我晚上看书。",
+    "example_pinyin": "Wǒ wǎnshang kàn shū.",
+    "example_tr": "Akşam kitap okuyorum."
+  },
+  {
+    "id": 218,
+    "hanzi": "喂",
+    "pinyin": "wèi",
+    "meaning": "alo",
+    "category": "function",
+    "example_zh": "喂，你好。",
+    "example_pinyin": "Wèi, nǐ hǎo.",
+    "example_tr": "Alo, merhaba."
+  },
+  {
+    "id": 219,
+    "hanzi": "问",
+    "pinyin": "wèn",
+    "meaning": "sormak",
+    "category": "verb",
+    "example_zh": "我想问你。",
+    "example_pinyin": "Wǒ xiǎng wèn nǐ.",
+    "example_tr": "Sana sormak istiyorum."
+  },
+  {
+    "id": 220,
+    "hanzi": "问题",
+    "pinyin": "wèntí",
+    "meaning": "soru, sorun",
+    "category": "noun",
+    "example_zh": "我有一个问题。",
+    "example_pinyin": "Wǒ yǒu yí gè wèntí.",
+    "example_tr": "Bir sorum var."
+  },
+  {
+    "id": 221,
+    "hanzi": "我",
+    "pinyin": "wǒ",
+    "meaning": "ben",
+    "category": "function",
+    "example_zh": "我是学生。",
+    "example_pinyin": "Wǒ shì xuéshēng.",
+    "example_tr": "Ben öğrenciyim."
+  },
+  {
+    "id": 222,
+    "hanzi": "我们",
+    "pinyin": "wǒmen",
+    "meaning": "biz",
+    "category": "function",
+    "example_zh": "我们去学校。",
+    "example_pinyin": "Wǒmen qù xuéxiào.",
+    "example_tr": "Okula gidiyoruz."
+  },
+  {
+    "id": 223,
+    "hanzi": "五",
+    "pinyin": "wǔ",
+    "meaning": "beş",
+    "category": "function",
+    "example_zh": "我有五个朋友。",
+    "example_pinyin": "Wǒ yǒu wǔ gè péngyou.",
+    "example_tr": "Beş arkadaşım var."
+  },
+  {
+    "id": 224,
+    "hanzi": "午饭",
+    "pinyin": "wǔfàn",
+    "meaning": "öğle yemeği",
+    "category": "noun",
+    "example_zh": "我们吃午饭。",
+    "example_pinyin": "Wǒmen chī wǔfàn.",
+    "example_tr": "Öğle yemeği yiyoruz."
+  },
+  {
+    "id": 225,
+    "hanzi": "喜欢",
+    "pinyin": "xǐhuan",
+    "meaning": "sevmek, hoşlanmak",
+    "category": "verb",
+    "example_zh": "我喜欢汉语。",
+    "example_pinyin": "Wǒ xǐhuan Hànyǔ.",
+    "example_tr": "Çinceyi seviyorum."
+  },
+  {
+    "id": 226,
+    "hanzi": "下",
+    "pinyin": "xià",
+    "meaning": "alt; inmek",
+    "category": "noun",
+    "example_zh": "书在桌子下。",
+    "example_pinyin": "Shū zài zhuōzi xià.",
+    "example_tr": "Kitap masanın altında."
+  },
+  {
+    "id": 227,
+    "hanzi": "下雨",
+    "pinyin": "xià yǔ",
+    "meaning": "yağmur yağmak",
+    "category": "verb",
+    "example_zh": "今天下雨。",
+    "example_pinyin": "Jīntiān xià yǔ.",
+    "example_tr": "Bugün yağmur yağıyor."
+  },
+  {
+    "id": 228,
+    "hanzi": "下班",
+    "pinyin": "xiàbān",
+    "meaning": "işten çıkmak",
+    "category": "verb",
+    "example_zh": "我五点下班。",
+    "example_pinyin": "Wǒ wǔ diǎn xiàbān.",
+    "example_tr": "Saat beşte işten çıkıyorum."
+  },
+  {
+    "id": 229,
+    "hanzi": "下课",
+    "pinyin": "xiàkè",
+    "meaning": "ders bitmek",
+    "category": "verb",
+    "example_zh": "我们下课了。",
+    "example_pinyin": "Wǒmen xiàkè le.",
+    "example_tr": "Dersimiz bitti."
+  },
+  {
+    "id": 230,
+    "hanzi": "下午",
+    "pinyin": "xiàwǔ",
+    "meaning": "öğleden sonra",
+    "category": "noun",
+    "example_zh": "我下午去商店。",
+    "example_pinyin": "Wǒ xiàwǔ qù shāngdiàn.",
+    "example_tr": "Öğleden sonra mağazaya gidiyorum."
+  },
+  {
+    "id": 231,
+    "hanzi": "先生",
+    "pinyin": "xiānsheng",
+    "meaning": "beyefendi",
+    "category": "noun",
+    "example_zh": "先生，您好。",
+    "example_pinyin": "Xiānsheng, nín hǎo.",
+    "example_tr": "Merhaba beyefendi."
+  },
+  {
+    "id": 232,
+    "hanzi": "现在",
+    "pinyin": "xiànzài",
+    "meaning": "şimdi",
+    "category": "noun",
+    "example_zh": "我现在在家。",
+    "example_pinyin": "Wǒ xiànzài zài jiā.",
+    "example_tr": "Şimdi evdeyim."
+  },
+  {
+    "id": 233,
+    "hanzi": "想",
+    "pinyin": "xiǎng",
+    "meaning": "istemek; düşünmek",
+    "category": "verb",
+    "example_zh": "我想喝水。",
+    "example_pinyin": "Wǒ xiǎng hē shuǐ.",
+    "example_tr": "Su içmek istiyorum."
+  },
+  {
+    "id": 234,
+    "hanzi": "小",
+    "pinyin": "xiǎo",
+    "meaning": "küçük",
+    "category": "adjective",
+    "example_zh": "这个很小。",
+    "example_pinyin": "Zhège hěn xiǎo.",
+    "example_tr": "Bu çok küçük."
+  },
+  {
+    "id": 235,
+    "hanzi": "小朋友",
+    "pinyin": "xiǎopéngyǒu",
+    "meaning": "çocuk",
+    "category": "noun",
+    "example_zh": "小朋友在学校。",
+    "example_pinyin": "Xiǎopéngyǒu zài xuéxiào.",
+    "example_tr": "Çocuklar okulda."
+  },
+  {
+    "id": 236,
+    "hanzi": "小时",
+    "pinyin": "xiǎoshí",
+    "meaning": "saat (süre)",
+    "category": "noun",
+    "example_zh": "我学了一个小时。",
+    "example_pinyin": "Wǒ xué le yí gè xiǎoshí.",
+    "example_tr": "Bir saat çalıştım."
+  },
+  {
+    "id": 237,
+    "hanzi": "小学",
+    "pinyin": "xiǎoxué",
+    "meaning": "ilkokul",
+    "category": "noun",
+    "example_zh": "弟弟在小学。",
+    "example_pinyin": "Dìdi zài xiǎoxué.",
+    "example_tr": "Erkek kardeşim ilkokulda."
+  },
+  {
+    "id": 238,
+    "hanzi": "小学生",
+    "pinyin": "xiǎoxuéshēng",
+    "meaning": "ilkokul öğrencisi",
+    "category": "noun",
+    "example_zh": "他是小学生。",
+    "example_pinyin": "Tā shì xiǎoxuéshēng.",
+    "example_tr": "O, ilkokul öğrencisi."
+  },
+  {
+    "id": 239,
+    "hanzi": "些",
+    "pinyin": "xiē",
+    "meaning": "(belirsiz çokluk ölçü sözcüğü)",
+    "category": "function",
+    "example_zh": "我买些水果。",
+    "example_pinyin": "Wǒ mǎi xiē shuǐguǒ.",
+    "example_tr": "Biraz meyve alıyorum."
+  },
+  {
+    "id": 240,
+    "hanzi": "写",
+    "pinyin": "xiě",
+    "meaning": "yazmak",
+    "category": "verb",
+    "example_zh": "我写汉字。",
+    "example_pinyin": "Wǒ xiě Hànzì.",
+    "example_tr": "Çin karakteri yazıyorum."
+  },
+  {
+    "id": 241,
+    "hanzi": "谢谢",
+    "pinyin": "xièxie",
+    "meaning": "teşekkür etmek",
+    "category": "verb",
+    "example_zh": "谢谢你。",
+    "example_pinyin": "Xièxie nǐ.",
+    "example_tr": "Teşekkür ederim."
+  },
+  {
+    "id": 242,
+    "hanzi": "新",
+    "pinyin": "xīn",
+    "meaning": "yeni",
+    "category": "adjective",
+    "example_zh": "这是一本新书。",
+    "example_pinyin": "Zhè shì yì běn xīn shū.",
+    "example_tr": "Bu yeni bir kitap."
+  },
+  {
+    "id": 243,
+    "hanzi": "星期",
+    "pinyin": "xīngqī",
+    "meaning": "hafta",
+    "category": "noun",
+    "example_zh": "一个星期有七天。",
+    "example_pinyin": "Yí gè xīngqī yǒu qī tiān.",
+    "example_tr": "Bir haftada yedi gün var."
+  },
+  {
+    "id": 244,
+    "hanzi": "星期日",
+    "pinyin": "xīngqīrì",
+    "meaning": "pazar",
+    "category": "noun",
+    "example_zh": "今天是星期日。",
+    "example_pinyin": "Jīntiān shì xīngqīrì.",
+    "example_tr": "Bugün pazar."
+  },
+  {
+    "id": 245,
+    "hanzi": "星期天",
+    "pinyin": "xīngqītiān",
+    "meaning": "pazar",
+    "category": "noun",
+    "example_zh": "今天是星期天。",
+    "example_pinyin": "Jīntiān shì xīngqītiān.",
+    "example_tr": "Bugün pazar."
+  },
+  {
+    "id": 246,
+    "hanzi": "休息",
+    "pinyin": "xiūxi",
+    "meaning": "dinlenmek",
+    "category": "verb",
+    "example_zh": "我在家休息。",
+    "example_pinyin": "Wǒ zài jiā xiūxi.",
+    "example_tr": "Evde dinleniyorum."
+  },
+  {
+    "id": 247,
+    "hanzi": "学",
+    "pinyin": "xué",
+    "meaning": "öğrenmek",
+    "category": "verb",
+    "example_zh": "我学汉语。",
+    "example_pinyin": "Wǒ xué Hànyǔ.",
+    "example_tr": "Çince öğreniyorum."
+  },
+  {
+    "id": 248,
+    "hanzi": "学生",
+    "pinyin": "xuéshēng",
+    "meaning": "öğrenci",
+    "category": "noun",
+    "example_zh": "我是学生。",
+    "example_pinyin": "Wǒ shì xuéshēng.",
+    "example_tr": "Öğrenciyim."
+  },
+  {
+    "id": 249,
+    "hanzi": "学习",
+    "pinyin": "xuéxí",
+    "meaning": "ders çalışmak",
+    "category": "verb",
+    "example_zh": "我在学习。",
+    "example_pinyin": "Wǒ zài xuéxí.",
+    "example_tr": "Ders çalışıyorum."
+  },
+  {
+    "id": 250,
+    "hanzi": "学校",
+    "pinyin": "xuéxiào",
+    "meaning": "okul",
+    "category": "noun",
+    "example_zh": "我去学校。",
+    "example_pinyin": "Wǒ qù xuéxiào.",
+    "example_tr": "Okula gidiyorum."
+  },
+  {
+    "id": 251,
+    "hanzi": "雪",
+    "pinyin": "xuě",
+    "meaning": "kar",
+    "category": "noun",
+    "example_zh": "我喜欢雪。",
+    "example_pinyin": "Wǒ xǐhuan xuě.",
+    "example_tr": "Karı seviyorum."
+  },
+  {
+    "id": 252,
+    "hanzi": "要",
+    "pinyin": "yào",
+    "meaning": "istemek, gerekmek",
+    "category": "verb",
+    "example_zh": "我要水。",
+    "example_pinyin": "Wǒ yào shuǐ.",
+    "example_tr": "Su istiyorum."
+  },
+  {
+    "id": 253,
+    "hanzi": "也",
+    "pinyin": "yě",
+    "meaning": "de, da",
+    "category": "adverb",
+    "example_zh": "我也是学生。",
+    "example_pinyin": "Wǒ yě shì xuéshēng.",
+    "example_tr": "Ben de öğrenciyim."
+  },
+  {
+    "id": 254,
+    "hanzi": "一",
+    "pinyin": "yī",
+    "meaning": "bir",
+    "category": "function",
+    "example_zh": "我有一个哥哥。",
+    "example_pinyin": "Wǒ yǒu yí gè gēge.",
+    "example_tr": "Bir ağabeyim var."
+  },
+  {
+    "id": 255,
+    "hanzi": "衣服",
+    "pinyin": "yīfu",
+    "meaning": "kıyafet",
+    "category": "noun",
+    "example_zh": "我买衣服。",
+    "example_pinyin": "Wǒ mǎi yīfu.",
+    "example_tr": "Kıyafet alıyorum."
+  },
+  {
+    "id": 256,
+    "hanzi": "医生",
+    "pinyin": "yīshēng",
+    "meaning": "doktor",
+    "category": "noun",
+    "example_zh": "他是医生。",
+    "example_pinyin": "Tā shì yīshēng.",
+    "example_tr": "O doktor."
+  },
+  {
+    "id": 257,
+    "hanzi": "医院",
+    "pinyin": "yīyuàn",
+    "meaning": "hastane",
+    "category": "noun",
+    "example_zh": "我去医院。",
+    "example_pinyin": "Wǒ qù yīyuàn.",
+    "example_tr": "Hastaneye gidiyorum."
+  },
+  {
+    "id": 258,
+    "hanzi": "一半",
+    "pinyin": "yíbàn",
+    "meaning": "yarım, yarısı",
+    "category": "function",
+    "example_zh": "我吃一半。",
+    "example_pinyin": "Wǒ chī yíbàn.",
+    "example_tr": "Yarısını yiyorum."
+  },
+  {
+    "id": 259,
+    "hanzi": "一下",
+    "pinyin": "yíxià",
+    "meaning": "bir kez, biraz",
+    "category": "function",
+    "example_zh": "请看一下。",
+    "example_pinyin": "Qǐng kàn yíxià.",
+    "example_tr": "Lütfen bir bak."
+  },
+  {
+    "id": 260,
+    "hanzi": "椅子",
+    "pinyin": "yǐzi",
+    "meaning": "sandalye",
+    "category": "noun",
+    "example_zh": "这是椅子。",
+    "example_pinyin": "Zhè shì yǐzi.",
+    "example_tr": "Bu bir sandalye."
+  },
+  {
+    "id": 261,
+    "hanzi": "一点儿",
+    "pinyin": "yìdiǎnr",
+    "meaning": "biraz",
+    "category": "function",
+    "example_zh": "我有一点儿水。",
+    "example_pinyin": "Wǒ yǒu yìdiǎnr shuǐ.",
+    "example_tr": "Biraz suyum var."
+  },
+  {
+    "id": 262,
+    "hanzi": "一些",
+    "pinyin": "yìxiē",
+    "meaning": "bazı, birkaç",
+    "category": "function",
+    "example_zh": "我买一些水果。",
+    "example_pinyin": "Wǒ mǎi yìxiē shuǐguǒ.",
+    "example_tr": "Biraz meyve alıyorum."
+  },
+  {
+    "id": 263,
+    "hanzi": "有",
+    "pinyin": "yǒu",
+    "meaning": "olmak, sahip olmak",
+    "category": "verb",
+    "example_zh": "我有书。",
+    "example_pinyin": "Wǒ yǒu shū.",
+    "example_tr": "Kitabım var."
+  },
+  {
+    "id": 264,
+    "hanzi": "有的",
+    "pinyin": "yǒude",
+    "meaning": "bazıları",
+    "category": "function",
+    "example_zh": "有的人是老师。",
+    "example_pinyin": "Yǒude rén shì lǎoshī.",
+    "example_tr": "Bazı insanlar öğretmen."
+  },
+  {
+    "id": 265,
+    "hanzi": "有点儿",
+    "pinyin": "yǒudiǎnr",
+    "meaning": "biraz, hafifçe",
+    "category": "adverb",
+    "example_zh": "我有点儿忙。",
+    "example_pinyin": "Wǒ yǒudiǎnr máng.",
+    "example_tr": "Biraz meşgulüm."
+  },
+  {
+    "id": 266,
+    "hanzi": "有些",
+    "pinyin": "yǒuxiē",
+    "meaning": "bazı, bazıları",
+    "category": "function",
+    "example_zh": "有些人在家。",
+    "example_pinyin": "Yǒuxiē rén zài jiā.",
+    "example_tr": "Bazı insanlar evde."
+  },
+  {
+    "id": 267,
+    "hanzi": "雨",
+    "pinyin": "yǔ",
+    "meaning": "yağmur",
+    "category": "noun",
+    "example_zh": "我喜欢雨。",
+    "example_pinyin": "Wǒ xǐhuan yǔ.",
+    "example_tr": "Yağmuru seviyorum."
+  },
+  {
+    "id": 268,
+    "hanzi": "元",
+    "pinyin": "yuán",
+    "meaning": "yuan",
+    "category": "function",
+    "example_zh": "这个十元。",
+    "example_pinyin": "Zhège shí yuán.",
+    "example_tr": "Bu on yuan."
+  },
+  {
+    "id": 269,
+    "hanzi": "月",
+    "pinyin": "yuè",
+    "meaning": "ay",
+    "category": "noun",
+    "example_zh": "现在是一月。",
+    "example_pinyin": "Xiànzài shì yí yuè.",
+    "example_tr": "Şimdi ocak."
+  },
+  {
+    "id": 270,
+    "hanzi": "再",
+    "pinyin": "zài",
+    "meaning": "yine; sonra",
+    "category": "adverb",
+    "example_zh": "请再说。",
+    "example_pinyin": "Qǐng zài shuō.",
+    "example_tr": "Lütfen tekrar söyle."
+  },
+  {
+    "id": 271,
+    "hanzi": "在",
+    "pinyin": "zài",
+    "meaning": "-de bulunmak; -de",
+    "category": "verb",
+    "example_zh": "我在学校。",
+    "example_pinyin": "Wǒ zài xuéxiào.",
+    "example_tr": "Okuldayım."
+  },
+  {
+    "id": 272,
+    "hanzi": "再见",
+    "pinyin": "zàijiàn",
+    "meaning": "görüşürüz",
+    "category": "verb",
+    "example_zh": "再见。",
+    "example_pinyin": "Zàijiàn.",
+    "example_tr": "Görüşürüz."
+  },
+  {
+    "id": 273,
+    "hanzi": "早",
+    "pinyin": "zǎo",
+    "meaning": "erken",
+    "category": "adjective",
+    "example_zh": "我来早了。",
+    "example_pinyin": "Wǒ lái zǎo le.",
+    "example_tr": "Erken geldim."
+  },
+  {
+    "id": 274,
+    "hanzi": "早饭",
+    "pinyin": "zǎofàn",
+    "meaning": "kahvaltı",
+    "category": "noun",
+    "example_zh": "我吃早饭。",
+    "example_pinyin": "Wǒ chī zǎofàn.",
+    "example_tr": "Kahvaltı ediyorum."
+  },
+  {
+    "id": 275,
+    "hanzi": "早上",
+    "pinyin": "zǎoshang",
+    "meaning": "sabah",
+    "category": "noun",
+    "example_zh": "我早上上课。",
+    "example_pinyin": "Wǒ zǎoshang shàngkè.",
+    "example_tr": "Sabah derse giriyorum."
+  },
+  {
+    "id": 276,
+    "hanzi": "怎么",
+    "pinyin": "zěnme",
+    "meaning": "nasıl",
+    "category": "function",
+    "example_zh": "你怎么去？",
+    "example_pinyin": "Nǐ zěnme qù?",
+    "example_tr": "Nasıl gidiyorsun?"
+  },
+  {
+    "id": 277,
+    "hanzi": "怎么样",
+    "pinyin": "zěnmeyàng",
+    "meaning": "nasıl, ne dersin",
+    "category": "function",
+    "example_zh": "你今天怎么样？",
+    "example_pinyin": "Nǐ jīntiān zěnmeyàng?",
+    "example_tr": "Bugün nasılsın?"
+  },
+  {
+    "id": 278,
+    "hanzi": "找",
+    "pinyin": "zhǎo",
+    "meaning": "aramak",
+    "category": "verb",
+    "example_zh": "我找我的书。",
+    "example_pinyin": "Wǒ zhǎo wǒ de shū.",
+    "example_tr": "Kitabımı arıyorum."
+  },
+  {
+    "id": 279,
+    "hanzi": "这",
+    "pinyin": "zhè",
+    "meaning": "bu",
+    "category": "function",
+    "example_zh": "这是我的书。",
+    "example_pinyin": "Zhè shì wǒ de shū.",
+    "example_tr": "Bu benim kitabım."
+  },
+  {
+    "id": 280,
+    "hanzi": "这边",
+    "pinyin": "zhèbiān",
+    "meaning": "burası, bu taraf",
+    "category": "function",
+    "example_zh": "请到这边来。",
+    "example_pinyin": "Qǐng dào zhèbiān lái.",
+    "example_tr": "Lütfen bu tarafa gel."
+  },
+  {
+    "id": 281,
+    "hanzi": "这个",
+    "pinyin": "zhège",
+    "meaning": "bu",
+    "category": "function",
+    "example_zh": "这个是苹果。",
+    "example_pinyin": "Zhège shì píngguǒ.",
+    "example_tr": "Bu bir elma."
+  },
+  {
+    "id": 282,
+    "hanzi": "这里",
+    "pinyin": "zhèlǐ",
+    "meaning": "burada",
+    "category": "function",
+    "example_zh": "我在这里。",
+    "example_pinyin": "Wǒ zài zhèlǐ.",
+    "example_tr": "Buradayım."
+  },
+  {
+    "id": 283,
+    "hanzi": "这儿",
+    "pinyin": "zhèr",
+    "meaning": "burada",
+    "category": "function",
+    "example_zh": "我在这儿。",
+    "example_pinyin": "Wǒ zài zhèr.",
+    "example_tr": "Buradayım."
+  },
+  {
+    "id": 284,
+    "hanzi": "这些",
+    "pinyin": "zhèxiē",
+    "meaning": "bunlar",
+    "category": "function",
+    "example_zh": "这些是书。",
+    "example_pinyin": "Zhèxiē shì shū.",
+    "example_tr": "Bunlar kitap."
+  },
+  {
+    "id": 285,
+    "hanzi": "真",
+    "pinyin": "zhēn",
+    "meaning": "gerçekten",
+    "category": "adverb",
+    "example_zh": "这个真好。",
+    "example_pinyin": "Zhège zhēn hǎo.",
+    "example_tr": "Bu gerçekten iyi."
+  },
+  {
+    "id": 286,
+    "hanzi": "正在",
+    "pinyin": "zhèngzài",
+    "meaning": "-mekte",
+    "category": "adverb",
+    "example_zh": "我正在吃饭。",
+    "example_pinyin": "Wǒ zhèngzài chī fàn.",
+    "example_tr": "Yemek yiyorum."
+  },
+  {
+    "id": 287,
+    "hanzi": "只",
+    "pinyin": "zhī",
+    "meaning": "(hayvanlar için ölçü sözcüğü)",
+    "category": "function",
+    "example_zh": "我有一只猫。",
+    "example_pinyin": "Wǒ yǒu yì zhī māo.",
+    "example_tr": "Bir kedim var."
+  },
+  {
+    "id": 288,
+    "hanzi": "知道",
+    "pinyin": "zhīdào",
+    "meaning": "bilmek",
+    "category": "verb",
+    "example_zh": "我知道。",
+    "example_pinyin": "Wǒ zhīdào.",
+    "example_tr": "Biliyorum."
+  },
+  {
+    "id": 289,
+    "hanzi": "中国",
+    "pinyin": "Zhōngguó",
+    "meaning": "Çin",
+    "category": "noun",
+    "example_zh": "我爱中国。",
+    "example_pinyin": "Wǒ ài Zhōngguó.",
+    "example_tr": "Çin'i seviyorum."
+  },
+  {
+    "id": 290,
+    "hanzi": "中文",
+    "pinyin": "Zhōngwén",
+    "meaning": "Çince",
+    "category": "noun",
+    "example_zh": "我说中文。",
+    "example_pinyin": "Wǒ shuō Zhōngwén.",
+    "example_tr": "Çince konuşuyorum."
+  },
+  {
+    "id": 291,
+    "hanzi": "中午",
+    "pinyin": "zhōngwǔ",
+    "meaning": "öğle",
+    "category": "noun",
+    "example_zh": "现在是中午。",
+    "example_pinyin": "Xiànzài shì zhōngwǔ.",
+    "example_tr": "Şimdi öğle."
+  },
+  {
+    "id": 292,
+    "hanzi": "中学",
+    "pinyin": "zhōngxué",
+    "meaning": "ortaokul",
+    "category": "noun",
+    "example_zh": "他在中学。",
+    "example_pinyin": "Tā zài zhōngxué.",
+    "example_tr": "O ortaokulda."
+  },
+  {
+    "id": 293,
+    "hanzi": "中学生",
+    "pinyin": "zhōngxuéshēng",
+    "meaning": "ortaokul öğrencisi",
+    "category": "noun",
+    "example_zh": "她是中学生。",
+    "example_pinyin": "Tā shì zhōngxuéshēng.",
+    "example_tr": "O, ortaokul öğrencisi."
+  },
+  {
+    "id": 294,
+    "hanzi": "住",
+    "pinyin": "zhù",
+    "meaning": "yaşamak, oturmak",
+    "category": "verb",
+    "example_zh": "我住在中国。",
+    "example_pinyin": "Wǒ zhù zài Zhōngguó.",
+    "example_tr": "Çin'de yaşıyorum."
+  },
+  {
+    "id": 295,
+    "hanzi": "桌子",
+    "pinyin": "zhuōzi",
+    "meaning": "masa",
+    "category": "noun",
+    "example_zh": "书在桌子上。",
+    "example_pinyin": "Shū zài zhuōzi shàng.",
+    "example_tr": "Kitap masanın üstünde."
+  },
+  {
+    "id": 296,
+    "hanzi": "字",
+    "pinyin": "zì",
+    "meaning": "karakter, yazı",
+    "category": "noun",
+    "example_zh": "这个字我认识。",
+    "example_pinyin": "Zhège zì wǒ rènshi.",
+    "example_tr": "Bu karakteri tanıyorum."
+  },
+  {
+    "id": 297,
+    "hanzi": "昨天",
+    "pinyin": "zuótiān",
+    "meaning": "dün",
+    "category": "noun",
+    "example_zh": "昨天我在家。",
+    "example_pinyin": "Zuótiān wǒ zài jiā.",
+    "example_tr": "Dün evdeydim."
+  },
+  {
+    "id": 298,
+    "hanzi": "坐",
+    "pinyin": "zuò",
+    "meaning": "oturmak",
+    "category": "verb",
+    "example_zh": "请坐。",
+    "example_pinyin": "Qǐng zuò.",
+    "example_tr": "Lütfen oturun."
+  },
+  {
+    "id": 299,
+    "hanzi": "做",
+    "pinyin": "zuò",
+    "meaning": "yapmak",
+    "category": "verb",
+    "example_zh": "我做晚饭。",
+    "example_pinyin": "Wǒ zuò wǎnfàn.",
+    "example_tr": "Akşam yemeği yapıyorum."
+  },
+  {
+    "id": 300,
+    "hanzi": "做饭",
+    "pinyin": "zuò fàn",
+    "meaning": "yemek pişirmek",
+    "category": "verb",
+    "example_zh": "妈妈在做饭。",
+    "example_pinyin": "Māma zài zuò fàn.",
+    "example_tr": "Annem yemek pişiriyor."
+  }
+]
